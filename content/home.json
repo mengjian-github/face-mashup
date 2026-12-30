@@ -1,0 +1,378 @@
+{
+  "title": "Face Mashup — Blend Two Faces Online Free, In Your Browser",
+  "description": "Mash up two photos into one face with a 0-100% blend slider. Auto face alignment, manual fix if it fails, instant download. Photos stay in your browser.",
+  "h1": "Face Mashup: Blend Two Faces Into One",
+  "heroText": "Pick two front-facing photos — or try the built-in sample pair — and Face Mashup lines up the eyes, nose and mouth, then blends the two faces as you drag the ratio from 0 to 100%. When the blend looks right, download the centered result. It runs in your browser, your photos are not uploaded to a server, and no account is needed to download. Auto-alignment misses sometimes; when it does, drag the face landmarks onto the eyes and mouth yourself.",
+  "ctas": [
+    {
+      "label": "Open the face mashup tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Pro plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Make a face mashup in one screen",
+      "body": "Two photos go in, one centered blended face comes out. The first screen holds the file picker, the sample pair, the 0–100% slider and the download button, with nothing else between you and the result. A face mashup takes about a minute once both photos are aligned.",
+      "items": [
+        {
+          "title": "Two photos at once",
+          "body": "Add both photos in one trip through the picker, or start with the built-in sample pair to see what a blend looks like before you use your own. Swap which photo is face A and which is face B at any point."
+        },
+        {
+          "title": "Live 0–100% blend",
+          "body": "The slider moves the result between the two faces continuously, so 50% is a true half-and-half and 30%/70% leans toward one side. Drag and a live face mashup preview redraws as you go."
+        },
+        {
+          "title": "Manual alignment when it is needed",
+          "body": "Automatic alignment runs first. When detection fails or the eyes and mouth are placed wrong, drag the landmarks onto the features yourself and blend again — a misaligned face is the usual reason a result looks swapped."
+        },
+        {
+          "title": "Free standard download",
+          "body": "The free result is a 1024 px centered blend with no watermark, and you do not need an account to download it. Higher-resolution exports and multi-ratio batches are what the [pricing page](/pricing/) sells."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the blend is built",
+      "body": "A face mashup has to do two things the eye cannot do by hand: put both photos on the same map, then combine the pixels at the ratio you choose. This is what happens between your photos and the download.",
+      "steps": [
+        {
+          "title": "1. Find the face landmarks",
+          "body": "Each photo is scanned in your browser for eye, nose and mouth points. Those points are what a face mashup aligns on, so a photo where they are found cleanly gives the best result."
+        },
+        {
+          "title": "2. Put both faces on one frame",
+          "body": "The two landmark maps are matched so the eyes sit at the same height and the faces share one scale and centre. One photo is rescaled or rotated to fit the other."
+        },
+        {
+          "title": "3. Blend at your ratio",
+          "body": "The aligned faces are combined pixel by pixel at the slider value. Nothing is generated or redrawn — the result is an average of the two faces you supplied."
+        },
+        {
+          "title": "4. Center and download",
+          "body": "The blended face is centred in the output. The standard face mashup download is 1024 px; a paid plan exports the same blend at 4096 px and can repeat it across several aspect ratios in one batch."
+        }
+      ],
+      "table": {
+        "caption": "What each stage reads and returns",
+        "columns": [
+          "Stage",
+          "Reads",
+          "Runs in",
+          "What you get"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Landmark search",
+              "eye, nose and mouth points from both photos",
+              "your browser",
+              "a landmark map for each face"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "stage-landmark",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://facemorph.me/"
+          },
+          {
+            "cells": [
+              "Alignment",
+              "the two landmark maps",
+              "your browser",
+              "both faces on one shared frame"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "stage-align",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://facemorph.me/"
+          },
+          {
+            "cells": [
+              "Blend",
+              "aligned faces and the 0–100% ratio",
+              "your browser",
+              "one averaged face image"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "stage-blend",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://facemorph.me/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "examples",
+      "title": "Worked examples and what they can't do",
+      "body": "The fastest way to judge a face mashup is to compare zero, half and full. On the built-in sample pair, 0% shows the first face untouched, 50% is an even blend of both, and 100% shows the second face untouched. A good face mashup is judged at the two ends before the middle.",
+      "items": [
+        {
+          "title": "A failure case you will meet",
+          "body": "Sunglasses, a face turned more than about 30°, or a face that takes up less than a tenth of the frame. Automatic detection fails on those, and a result that looks swapped is the usual sign."
+        },
+        {
+          "title": "What a blend cannot give you",
+          "body": "It will not guess what the two people's child would look like, change the hair, or age a face. The result is an average of the pixels you gave it, so the lighting and expression of both photos carry into it."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Check the ends first",
+          "body": "Push the slider to 0 and the result should be the first photo with nothing of the second in it. Push it to 100 and it should be the second. If either end drifts or leans, the alignment on that photo is off — fix the points before judging the middle."
+        },
+        {
+          "title": "Walk 10% at a time",
+          "body": "Start at 50 and nudge the ratio 10% either way. Between 40% and 60% most of the visible change happens; below 20% the second face is barely there and above 80% the first has almost gone."
+        },
+        {
+          "title": "Pick the stop that reads as one person",
+          "body": "At 30% or 70% the result leans toward one of the two faces while still carrying a trace of the other — the setting people use for a parent-and-child or couple blend. Stop where the face still looks like a person rather than a smudge."
+        },
+        {
+          "title": "Compare the two orders",
+          "body": "Swapping which photo is face A and which is face B flips the scale, so 70% toward A becomes 30%. If you like a blend, note the percentage and which photo was on which side so you can get back to it."
+        }
+      ],
+      "table": {
+        "caption": "What the 0–100% scale means at each stop",
+        "columns": [
+          "Ratio",
+          "How much of face A",
+          "How much of face B",
+          "What you see"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0%",
+              "all",
+              "none",
+              "face A, unchanged"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "ratio-0",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://homiwork.com/"
+          },
+          {
+            "cells": [
+              "25%",
+              "three quarters",
+              "one quarter",
+              "mostly face A with a trace of B"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "ratio-25",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://homiwork.com/"
+          },
+          {
+            "cells": [
+              "50%",
+              "half",
+              "half",
+              "an even blend of both"
+            ],
+            "status": "working",
+            "recordKey": "ratio-50",
+            "evidenceRefs": [
+              "ev_142"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://homiwork.com/"
+          },
+          {
+            "cells": [
+              "75%",
+              "one quarter",
+              "three quarters",
+              "mostly face B with a trace of A"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "ratio-75",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://homiwork.com/"
+          },
+          {
+            "cells": [
+              "100%",
+              "none",
+              "all",
+              "face B, unchanged"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "ratio-100",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://homiwork.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "alignment-help",
+      "title": "When automatic alignment misses",
+      "body": "Automatic face detection is strong on straight-on portraits and weak on everything else. If the result looks swapped or the slider seems to drag features sideways, the landmarks need placing by hand — a face mashup is only as good as its alignment.",
+      "items": [
+        {
+          "title": "Points that will not stay put",
+          "body": "If a point snaps to the wrong feature, zoom in further and place it at the shared corner of the eye, not the middle of the lid. Landmark points sit on the outline of the feature, so the inner and outer eye corners are the steadiest anchors."
+        },
+        {
+          "title": "A tilt of more than about 30°",
+          "body": "A head tilted sideways or a photo taken from below can return no landmarks at all. Rotate the photo upright in your own viewer before adding it, or crop the face out and add the crop."
+        },
+        {
+          "title": "More than one face in a photo",
+          "body": "Detection takes the largest face in the frame, so a group photo with a second person in it blends the wrong person unless you crop to the face you want first."
+        },
+        {
+          "title": "A photo it cannot align at all",
+          "body": "If the landmark search returns nothing twice, a profile, heavy shadow or a face smaller than 100 px cannot be aligned by hand either. Pick a straight-on photo for that side instead."
+        },
+        {
+          "title": "Lighting that makes a blend look wrong",
+          "body": "A face lit from the side against a flat front-lit face shifts the eyes in the average. Matched-daylight photos give the cleanest mid-ratio result; a hard shadow across one eye will survive into the blend."
+        },
+        {
+          "title": "Different face sizes",
+          "body": "The alignment scales each face to the shared frame, so a close-up and a wide shot of the same size face still land together. What it cannot fix is a face turned away, which shows up as one eye much closer to the frame edge."
+        },
+        {
+          "title": "Colour and skin tone differences",
+          "body": "At 50% the two skin tones average, so a pair with very different lighting or tone lands at a tone between the two. Try 60%/40% if you want one face to keep more of its own colour."
+        },
+        {
+          "title": "Hair and background that do not match",
+          "body": "Only the face frame is blended; the hairline and background come from whichever photo the alignment puts on top and are averaged at the edges. A plain wall behind both faces keeps the edge of the blend from looking doubled."
+        }
+      ],
+      "steps": [
+        {
+          "title": "1. Switch to manual alignment",
+          "body": "The tool offers manual alignment whenever automatic detection fails or you suspect it is wrong. This changes only where the eyes, nose and mouth are marked; the blend still runs the same way."
+        },
+        {
+          "title": "2. Drag the points onto the features",
+          "body": "Put one point on each eye and one on the mouth corners. A common mistake is placing the eyes on the eyebrows — move them down onto the pupil line. Pinch to zoom on a phone, use the browser zoom on a desktop."
+        },
+        {
+          "title": "3. Re-check at 0% and 100%",
+          "body": "Push the ratio to each end before trusting the middle. If 0% looks identical to the first photo and 100% to the second, both faces are aligned; if either is lopsided, the points are off."
+        },
+        {
+          "title": "4. Find which photo is off",
+          "body": "Flip the ratio between the two photos to see which one shifts. Only the misaligned photo needs new points; leave the other alone."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your photos stay in your browser",
+      "body": "The blending runs on the device you are using, and that is the whole point of a browser-side face mashup. Your photos are read from the file picker and drawn on the screen — they are not uploaded, so there is no copy of them on a server to lose, leak or keep.",
+      "items": [
+        {
+          "title": "No upload",
+          "body": "Face landmarks, alignment and the blend all happen in the browser you are already using. Nothing is sent to a server, so there is no account, no email address and no file list for us to store."
+        },
+        {
+          "title": "Photos are not kept",
+          "body": "The result is a file you download to your own device. Close the tab and the photos are gone unless you saved them. The site holds no copy and has none to delete."
+        },
+        {
+          "title": "No account, no tracking cookies",
+          "body": "You do not need to sign in to blend or download. The page sets only the cookies a paid checkout would need, and no advertising or tracking cookies — the same for a free user and a subscriber."
+        },
+        {
+          "title": "What is not here",
+          "body": "The site does not store a library of your blends, does not share photos with third parties and does not run a recogniser over them. A 50% blend is an average of pixels, not a prediction of what anyone would look like."
+        },
+        {
+          "title": "Working offline",
+          "body": "Once the page has loaded, the tool keeps working if the connection drops — a useful check that your photos never left the device. On a shared or work computer, reload the tab after you have downloaded to clear the preview from the screen."
+        }
+      ]
+    },
+    {
+      "id": "synonyms",
+      "title": "Face merger, combiner, mixer, morph",
+      "body": "Visitors arrive looking for slightly different words for the same job: a face merger, a face combiner, a face mixer, a face morph, or simply a way to blend two faces. This page is the face mashup tool for all of them — one page, one blend.",
+      "items": [
+        {
+          "title": "Face merger",
+          "body": "A face merger is the same job — two faces into one image. The difference here is that the merge is a continuous ratio rather than a single fixed result."
+        },
+        {
+          "title": "Face combiner",
+          "body": "A face combiner usually means joining two portraits side by side. This tool combines them into one face instead: the two photos become a single centered image, not a diptych."
+        },
+        {
+          "title": "Face mixer",
+          "body": "A face mixer means the ratio is yours: hold a face mashup at 30% for a closer likeness to one person, push it to 70% for the other. The ratio is a slider, not a preset, and it stays live."
+        },
+        {
+          "title": "Face morph",
+          "body": "A face morph is the in-between of two faces. At 50% that is exactly what you get, and the slider lets you pick any in-between value from 0 to 100%."
+        },
+        {
+          "title": "Blend two faces",
+          "body": "If you searched for a way to blend two faces and get a picture back, this is the page — both photos in one picker, one result, one download."
+        },
+        {
+          "title": "What these words do not mean here",
+          "body": "This is not a face swap, which replaces one face in a photo, and it is not a baby predictor. It averages the two faces you give it, nothing more."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Face Mashup free?",
+      "answer": "Yes. The tool is free in the browser: pick two photos, align, blend and download a 1024 px centered result with no watermark. The free monthly allowance is 30 blends."
+    },
+    {
+      "question": "Do I have to sign up to use it?",
+      "answer": "No account is needed to blend or download. Sign-in only appears when you buy a paid plan or restore one."
+    },
+    {
+      "question": "What should the photos look like?",
+      "answer": "Front-facing, both eyes and the mouth visible, no sunglasses, and the face taking up more than a tenth of the frame. A square headshot is the easiest to align; a full-body photo works if the face is large enough."
+    },
+    {
+      "question": "What happens if I close the tab?",
+      "answer": "The blend is not saved on any server. Download the image before you close the tab; after that the photos are gone from the tool."
+    },
+    {
+      "question": "Where do the paid exports go to?",
+      "answer": "Paid plans export 4096 px files and run multi-ratio batches; a free download and a paid export come from the same tool. Plan limits and prices are on the pricing page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://facemashup.org/#software",
+        "name": "Face Mashup",
+        "applicationCategory": "PhotoApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://facemashup.org/",
+        "description": "Blend two front-facing photos into one centered face with a live 0-100% ratio slider. Auto face alignment, manual landmark adjustment, free 1024 px download.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}

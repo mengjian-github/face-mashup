@@ -1,0 +1,78 @@
+{
+  "title": "Face Mashup Refund and Cancellation",
+  "description": "How cancellation and refunds work for Face Mashup plans and one-time HD export packs, and what happens to your monthly allowance.",
+  "h1": "Face Mashup refund and cancellation",
+  "heroText": "Cancel a plan at any time and it runs to the end of the period you already paid for. An unused export pack can be refunded within 14 days of purchase.",
+  "ctas": [
+    {
+      "label": "Start a refund request",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling-a-plan",
+      "title": "Cancelling a plan",
+      "body": "Cancellation stops the next charge and leaves the current period in place.",
+      "items": [
+        {
+          "title": "When it takes effect",
+          "body": "From your account or by writing through the [contact page](/contact/), effective at the end of the period you already paid. No partial refund for a month already begun."
+        },
+        {
+          "title": "What you keep until then",
+          "body": "HD export, batch ratios and the monthly merge allowance stay usable to the last day of the paid period."
+        },
+        {
+          "title": "A yearly plan",
+          "body": "Cancel before the end of the term and it does not renew. The time already paid for stays yours."
+        }
+      ]
+    },
+    {
+      "id": "refunding-a-pack",
+      "title": "Refunding an export pack",
+      "body": "The 10 HD Exports pack is bought once.",
+      "items": [
+        {
+          "title": "Unused pack",
+          "body": "Refundable in full within 14 days of purchase while no export has been used. The purchase is reversed to the original payment method."
+        },
+        {
+          "title": "Partly used pack",
+          "body": "A pack with exports already used is not refundable for the part already used."
+        },
+        {
+          "title": "How to ask",
+          "body": "Send the email address on the account, the purchase date and the pack name through the contact form. Do not send card numbers."
+        }
+      ]
+    },
+    {
+      "id": "when-a-result-is-wrong",
+      "title": "When a result is wrong",
+      "body": "A broken merge is worth reporting even when there is nothing to refund.",
+      "items": [
+        {
+          "title": "Free tool",
+          "body": "On the free tool there is nothing to refund. The [contact page](/contact/) form asks for what the photos and the blend ratio were, and the alignment step gets looked at."
+        },
+        {
+          "title": "Paid export",
+          "body": "An export that failed or arrived unusable is replaced, or refunded if the plan turns out not to work with your photos."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Face Mashup Refund and Cancellation",
+    "url": "https://facemashup.org/refund/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}

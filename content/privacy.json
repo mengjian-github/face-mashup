@@ -1,0 +1,87 @@
+{
+  "title": "Face Mashup Privacy Policy",
+  "description": "How Face Mashup handles the photos you load: processed in your browser, not uploaded, with account records kept only when you buy a plan.",
+  "h1": "Face Mashup privacy policy",
+  "heroText": "Your photos are read in your browser. Face Mashup never uploads them, never stores a face merger on a server, and has nothing to show anyone about a mix you never saved.",
+  "ctas": [
+    {
+      "label": "See what the tool does",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "photos-stay-in-your-browser",
+      "title": "Photos stay in your browser",
+      "body": "The two photos you pick are decoded, aligned and blended on your device — the same face mixer works whether or not you are signed in. No image file, no face thumbnail and no copy of your result is sent to a server for the merge itself.",
+      "items": [
+        {
+          "title": "What leaves your device",
+          "body": "Only the small request that draws the page: the HTML, styles, scripts and a built-in sample image if you load it. Those carry no photo of yours."
+        },
+        {
+          "title": "What is left on your device",
+          "body": "Your browser may hold the page in its cache. Your latest downloaded result sits in your downloads folder, where you put it. Face Mashup adds no permanent copy of its own."
+        },
+        {
+          "title": "If you close the tab early",
+          "body": "Nothing is waiting on a server to be finished later, because nothing was sent. The photos you selected are gone from the tool the moment the page closes."
+        }
+      ]
+    },
+    {
+      "id": "what-we-do-keep",
+      "title": "What is kept when you buy a plan",
+      "body": "A paid plan needs an account, and an account needs a record of who owns it.",
+      "items": [
+        {
+          "title": "Account records",
+          "body": "The email address you sign in with, the plan you hold, the period it runs to, and a count of the exports used in the current period, so the allowance can be enforced."
+        },
+        {
+          "title": "Payment records",
+          "body": "The payment provider handles the card. Face Mashup keeps the charge amount, the date, the plan name and a transaction reference — never your card number."
+        },
+        {
+          "title": "Nothing about the content",
+          "body": "The account record does not include your photos, your blends or the faces in them. It cannot describe what you made."
+        }
+      ]
+    },
+    {
+      "id": "who-else-sees-it",
+      "title": "Who else sees it",
+      "body": "No analytics network, ad network or third-party tracker is loaded on Face Mashup.",
+      "items": [
+        {
+          "title": "The hosting and payment services",
+          "body": "The site is served by a web host and its checkout is run by a payment provider. They process requests the way any site's host does: an IP address and a user agent in a log, and payment details for a purchase."
+        },
+        {
+          "title": "Your rights",
+          "body": "You can ask to see, correct or delete the account record Face Mashup holds, and it will be done. The request goes through the [contact page](/contact/) message form."
+        },
+        {
+          "title": "A change to this policy",
+          "body": "If the way photos or records are handled changes, this page is updated before the change takes effect, with the new wording visible."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Face Mashup Privacy Policy",
+    "url": "https://facemashup.org/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}

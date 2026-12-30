@@ -1,0 +1,156 @@
+{
+  "title": "Face Mashup Pricing — Free Blend, HD Export Plans",
+  "description": "Face Mashup pricing: the free blend stays free, and the plans that add HD export, batch ratios and higher monthly merges.",
+  "h1": "Face Mashup Pricing",
+  "heroText": "Use the plans here when the free standard blend is not enough: you need an HD export, a larger monthly merge allowance, or several aspect ratios of the same mix at once. Blending two photos stays free and needs no account — the [free mashup tool](/) does the whole blend without a price attached.",
+  "ctas": [
+    {
+      "label": "Start a free merge",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plan and price list",
+      "body": "Each option is bought on the seller's checkout with the period shown. Monthly plans renew until you cancel; the export pack is a single purchase.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "Blend two faces, move the blend ratio, reset the alignment and download the centered result at standard size. No account and no payment."
+        },
+        {
+          "title": "Pro — monthly",
+          "body": "For a couple of sessions a week. Intro offer: $2.99 for your first month, then $6.99/month. 300 merges a month, HD export at up to 4096 px, and 100 batch exports a month across 4 aspect ratios."
+        },
+        {
+          "title": "Pro — yearly",
+          "body": "Billed $59 once for the year, for the same monthly allowance. 300 merges a month, HD export at up to 4096 px, and 100 batch exports a month across 4 aspect ratios."
+        },
+        {
+          "title": "Studio — monthly",
+          "body": "For steady output: $14.99 a month, 1000 merges a month, HD export at up to 4096 px, and 400 batch exports a month across 9 aspect ratios."
+        },
+        {
+          "title": "Studio — yearly",
+          "body": "Billed $119 once for the year, for the same monthly allowance. 1000 merges a month, HD export at up to 4096 px, and 400 batch exports a month across 9 aspect ratios."
+        },
+        {
+          "title": "10 HD Exports — one-time pack",
+          "body": "$4.99 once, for ten HD exports at up to 4096 px with no recurring charge. No batch exports are included."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Only the differences that change what you can export, in one row per plan.",
+      "table": {
+        "caption": "Face Mashup plan comparison",
+        "columns": [
+          "Plan",
+          "Price",
+          "Merges per month",
+          "HD export",
+          "Batch exports per month",
+          "Batch ratios"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "Standard blend",
+              "Standard size",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cells": [
+              "Pro",
+              "$6.99/mo · $59/yr",
+              "300",
+              "Up to 4096 px",
+              "100",
+              "4"
+            ]
+          },
+          {
+            "cells": [
+              "Studio",
+              "$14.99/mo · $119/yr",
+              "1000",
+              "Up to 4096 px",
+              "400",
+              "9"
+            ]
+          },
+          {
+            "cells": [
+              "10 HD Exports",
+              "$4.99 once",
+              "—",
+              "Up to 4096 px",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Before the first charge",
+      "body": "Checkout is run by Stripe, which shows the amount and currency on the card before you confirm and holds your payment details; Face Mashup never stores a card number. A charge you do not recognise, or a pack that did not count down, goes through the [contact page](/contact/) form. The rules behind the answers below are on the [refund page](/refund/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does Face Mashup cost?",
+      "answer": "The blend is free. Pro is $6.99 a month, Studio is $14.99 a month, yearly Pro is $59 and yearly Studio is $119, and a one-time pack of 10 HD Exports costs $4.99."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "There is no separate trial. The standard blend is free with no account, and Pro's first month costs $2.99 — the intro offer on the Pro card — so the paid path can be tried for the price of one month."
+    },
+    {
+      "question": "Does a plan renew automatically?",
+      "answer": "Monthly and yearly plans renew automatically until you cancel. Cancelling at any time stops the next charge and leaves the paid period running to its end."
+    },
+    {
+      "question": "What happens to my allowance if I cancel?",
+      "answer": "HD export, batch ratios and the monthly merge allowance stay usable to the last day of the period you already paid for. Nothing is charged again after that."
+    },
+    {
+      "question": "Can I get a refund on a subscription?",
+      "answer": "A subscription is not refunded for a month already begun: cancelling stops the next charge and the period you paid for runs to its end. The 10 HD Exports pack is refundable in full within 14 days while no export has been used. The [refund page](/refund/) holds the exact wording."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Face Mashup",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "6.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio",
+        "price": "14.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "10 HD Exports",
+        "price": "4.99",
+        "priceCurrency": "USD"
+      }
+    ]
+  }
+}
