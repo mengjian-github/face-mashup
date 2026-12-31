@@ -61,10 +61,10 @@ export default function AnalyticsLoader() {
     // Microsoft Clarity
     if (typeof tags.clarity === "string" && tags.clarity) {
       if (!w.clarity) {
-        const clarity = function clarity() {
+        const clarity: ((...args: unknown[]) => void) & { q?: unknown[] } = function clarity() {
           // eslint-disable-next-line prefer-rest-params
           (clarity.q = clarity.q || []).push(arguments);
-        } as ((...args: unknown[]) => void) & { q?: unknown[] };
+        };
         clarity.q = clarity.q || [];
         w.clarity = clarity;
       }
