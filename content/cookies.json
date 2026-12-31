@@ -1,0 +1,70 @@
+{
+  "title": "Face Mashup Cookie Notice",
+  "description": "Which cookies Face Mashup sets and why: what is needed to keep a page working, what a signed-in account holds, and how to clear them.",
+  "h1": "Face Mashup cookies notice",
+  "heroText": "Face Mashup sets no advertising or tracking cookies. The cookies it uses are the ones a site needs to serve a page and, if you pay, to keep you signed in.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-set",
+      "title": "What is set",
+      "body": "Two kinds of cookie, each with a job.",
+      "items": [
+        {
+          "title": "A session cookie",
+          "body": "Set when you sign in to a paid plan, so the site knows which account this browser belongs to. It expires when the session ends."
+        },
+        {
+          "title": "A security cookie",
+          "body": "A short-lived token that protects a sign-in from being reused by another page. It carries no personal detail."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-set",
+      "title": "What is not set",
+      "body": "Nothing here follows you to another site.",
+      "items": [
+        {
+          "title": "No advertising or analytics",
+          "body": "No network loads a tracking script on this site, and there is no cookie named for an ad platform or a statistics service."
+        },
+        {
+          "title": "Nothing tied to your photos",
+          "body": "Photos are read in your browser, so no cookie could refer to them."
+        }
+      ]
+    },
+    {
+      "id": "how-to-clear-them",
+      "title": "How to clear them",
+      "body": "Your browser's site-data controls remove every cookie for this site at once.",
+      "items": [
+        {
+          "title": "Signing out",
+          "body": "Signing out of a paid plan clears the session cookie and ends the session."
+        },
+        {
+          "title": "Afterwards",
+          "body": "You are treated as an ordinary visitor until you sign in again. The [privacy page](/privacy/) says what an account holds."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Face Mashup Cookie Notice",
+    "url": "https://facemashup.org/cookies/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}

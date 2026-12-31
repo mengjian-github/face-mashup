@@ -1,0 +1,93 @@
+{
+  "title": "Face Mashup Terms of Use",
+  "description": "The terms for using Face Mashup: what the tool is, what you may load into it, how paid plans and exports work, and the limits of the service.",
+  "h1": "Face Mashup terms of use",
+  "heroText": "These terms cover anyone who uses Face Mashup, whether on the free tool or on a paid plan. Using the site means you accept them.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-face-mashup-is",
+      "title": "What Face Mashup is",
+      "body": "Face Mashup is a browser tool that blends two photos into one face. It is an independent site and is not affiliated with, endorsed by or sponsored by any of the brands or face-mashup tools it is compared with.",
+      "items": [
+        {
+          "title": "What it gives you",
+          "body": "A merged image at the blend ratio you choose, the ability to reset and re-align, and a download of the centered result. Paid plans add HD export, more merges and batch ratios."
+        },
+        {
+          "title": "What Face Mashup does not guarantee",
+          "body": "A blend is a visual mix of two photos, not an identification or a likeness of any real outcome. Faces in the output depend on the photos you supply."
+        }
+      ]
+    },
+    {
+      "id": "your-photos",
+      "title": "Your photos and your responsibility",
+      "body": "You may load only photos you took yourself, that show you, or that you have permission to use.",
+      "items": [
+        {
+          "title": "Rights you must hold",
+          "body": "Do not blend a person's photos without their consent, and do not use the result to impersonate, harass, defame or mislead anyone."
+        },
+        {
+          "title": "What you send",
+          "body": "You confirm that the photos you load are lawful for you to use, and you take responsibility for how the output is used."
+        }
+      ]
+    },
+    {
+      "id": "accounts-and-payment",
+      "title": "Accounts, plans and payment",
+      "body": "Prices, periods and allowances are set out on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "Billing",
+          "body": "Monthly and yearly plans renew automatically until cancelled. The price charged is the one shown on the pricing page at the time of the charge."
+        },
+        {
+          "title": "Cancellation and refunds",
+          "body": "Cancel at any time; the plan runs to the end of the period already paid. The [refund page](/refund/) holds the full terms."
+        },
+        {
+          "title": "What may be refused",
+          "body": "An account may be closed, and a paid period is not refunded, where the tool is used to break these terms or the law."
+        }
+      ]
+    },
+    {
+      "id": "limits-of-the-service",
+      "title": "Limits and liability",
+      "body": "The service runs on a best-effort basis and may change, pause or be withdrawn.",
+      "items": [
+        {
+          "title": "No warranty",
+          "body": "The tool is provided as it is, without a guarantee that a merge will look right for a given pair of photos or that a service is available at every moment."
+        },
+        {
+          "title": "Limits of liability",
+          "body": "To the extent the law allows, Face Mashup is not liable for indirect losses, for a result you chose to publish, or for anything beyond the amount you paid in the previous period."
+        },
+        {
+          "title": "Governing law",
+          "body": "These terms are governed by the laws where the site's owner operates, unless your own local law gives you stronger rights."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Face Mashup Terms of Use",
+    "url": "https://facemashup.org/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}

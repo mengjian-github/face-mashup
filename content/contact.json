@@ -1,0 +1,86 @@
+{
+  "title": "Contact Face Mashup",
+  "description": "Contact Face Mashup: tell us about a wrong result, a missing feature, a billing question or a deletion request, using the message form.",
+  "h1": "Contact Face Mashup",
+  "heroText": "Write to us through the message form on this page. It reaches the person who runs Face Mashup, who reads every message.",
+  "ctas": [
+    {
+      "label": "Start a free merge",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Anything below gets read and answered.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "A merged face that came out shifted, squashed, in the wrong place, or blank. Include the two photos you used if you still have them."
+        },
+        {
+          "title": "A feature that is missing",
+          "body": "A download format, an export size or a way of working with photos that the tool does not offer. Tell Face Mashup what you were trying to do, not only what you wanted added."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "A charge you do not recognise, a plan you did not mean to buy, an export pack that did not count down, or a question about an invoice."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Ask for your account and its records to be deleted, or ask what is held about you. See what is collected on the [privacy page](/privacy/) before you write."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A message that can be acted on without a reply asking for the same thing again goes faster.",
+      "items": [
+        {
+          "title": "For a wrong result",
+          "body": "Which photo was face A, which was face B, and what the blend ratio was set to when the result came out. Describe what you expected instead."
+        },
+        {
+          "title": "For a billing question",
+          "body": "The email address on the account, the plan name, and the date of the charge. Do not send card numbers."
+        },
+        {
+          "title": "For a deletion request",
+          "body": "The email address on the account, and whether the whole account should be removed or only a single merged result."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What Face Mashup cannot help with",
+      "body": "A few things are outside the tool's reach and stay outside it.",
+      "items": [
+        {
+          "title": "Recovering a photo never stored",
+          "body": "The blend of two faces runs in your browser and the photos are not kept by Face Mashup, so there is no copy to send back or recover."
+        },
+        {
+          "title": "Using photos you do not have rights to",
+          "body": "Face Mashup cannot check that you may use a photo. If a photo is not yours or not licensed for it, the tool's [terms](/terms/) require you to leave it out."
+        },
+        {
+          "title": "Identifying people",
+          "body": "Face Mashup does not tell you who someone is, and it will not try. Do not send photos asking for an identification."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Face Mashup",
+    "url": "https://facemashup.org/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}

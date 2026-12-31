@@ -1,0 +1,1242 @@
+{
+  "title": "Face Mashup — Blend Two Faces Online Free",
+  "description": "Mash up two photos into one face with a 0-100% blend slider. Auto face alignment, manual fix if it fails, free PNG download. Photos stay in your browser.",
+  "brandName": "Face Mashup",
+  "domain": "facemashup.org",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Face Mashup — Blend Two Faces Online Free, In Your Browser",
+    "description": "Mash up two photos into one face with a 0-100% blend slider. Auto face alignment, manual fix if it fails, instant download. Photos stay in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Face Mashup",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "db097de31907f795e23c64f835ded450d2e3bd4e45b209517d8315477b11ecab",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:fcaffa1358828118ba85301279d4428a3a7906c73d1b72dd48dca740c8cc677b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Face Mashup Pricing — Free Blend, HD Export Plans",
+    "description": "Face Mashup pricing: the free blend stays free, and the plans that add HD export, batch ratios and higher monthly merges.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "38c27fe20d93d8e975db164fc3f07c98aa8556be55a042038bedbbcbc47624b6",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:2ce1472e10feaa5376980c5816db3181083a5e10147425391709142df5a0aef8",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Face Mashup",
+    "description": "Contact Face Mashup: tell us about a wrong result, a missing feature, a billing question or a deletion request, using the message form.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact Face Mashup",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a986e70f737bdd7e57b99cb3eb5cef7f594fe5bc75de629088b25d6423039edd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:98bb4998d20ee08501d16f6f1efc6a2925df57ba7bea6a754afcdbf1456c2aec",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Face Mashup Terms of Use",
+    "description": "The terms for using Face Mashup: what the tool is, what you may load into it, how paid plans and exports work, and the limits of the service.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Face Mashup Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e90001ea912ea8476342d8bea99ab064fee62d9c5f1990c4422db7667a90e376",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4535fa47f5380d075392dd109a22a57aec524edfe6eb8765c1f80fc4ed7cf6f8",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Face Mashup Privacy Policy",
+    "description": "How Face Mashup handles the photos you load: processed in your browser, not uploaded, with account records kept only when you buy a plan.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Face Mashup Privacy Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "7e995ca50e88b4a1d2a08acdccfd79e9f3a440ce52fa7746b1425279e0bb5e9c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8cd240d0b885ddbb310a1dae014b27c3006e9a6dbb4ea05c6413d47249bafa28",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Face Mashup Cookie Notice",
+    "description": "Which cookies Face Mashup sets and why: what is needed to keep a page working, what a signed-in account holds, and how to clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Face Mashup Cookie Notice",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b6c9946b77a601c188dbd64e78a457f3abd3cc228a9bd7cae94ae6abcc6d5eb9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0a2e055653d375f7f4359dc451abdb2f440301d5613baeead0bba23f44b5f041",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Face Mashup Refund and Cancellation",
+    "description": "How cancellation and refunds work for Face Mashup plans and one-time HD export packs, and what happens to your monthly allowance.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Face Mashup Refund and Cancellation",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "97a8895730e00a8bf8a2cf8b78d6dcb87ec46fb4d18237ac3fafcbbffc22641e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0121d85dee2ca986788ad650015da596b30d9d075abcbfb55422c79f9288db8f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  }
+],
+  "nav": [
+  {
+    "label": "Blend faces",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#d5ee63",
+  "surface": "#ffffff",
+  "text": "#14170c",
+  "accent": "#14352a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "nav-hero-tool-opening",
+    "tool-4-how-it-works-examples-0-100-alignment-help-privacy-synonyms-faq-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.5,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#d5ee63",
+    "surface": "#ffffff",
+    "text": "#14170c",
+    "accent": "#14352a",
+    "secondary": "#0f2b21",
+    "gradient": {
+      "angle": 195,
+      "from": "#bed85c",
+      "to": "#9bb752"
+    },
+    "font": "'Work Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "headingFont": "'Space Grotesk', 'Work Sans', system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "dropwell": "",
+    "input": "",
+    "select": "",
+    "slider": "",
+    "primary": "",
+    "notReady": "",
+    "secondary": "",
+    "cards": "",
+    "steps": "",
+    "timeline": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.25
+    },
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.2,0,0,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Average two faces, not invent one.",
+    "lede": "Pick two photos, drag the ratio, and download the centered blended face — all of it in your browser."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "variant": "常规左中右单行：左端 32px 方标（两枚错位半圆）+ 'Face Mashup' 字标；紧邻按 ~28px 词距成组的",
+        "label": "页眉"
+      },
+      {
+        "type": "hero",
+        "variant": "只渲染冻结 H1 一行 'Face Mashup: Blend Two Faces Into One'（Space Gr",
+        "label": "首屏题名"
+      },
+      {
+        "type": "tool",
+        "variant": "一整块横贯内容宽的纸白工作台（#FFFFFF、2px #14170C 边、14px 圆角、24px 内边距），内部一条单",
+        "label": "接缝工作台",
+        "capability": "face-mashup-blend",
+        "motion": "拖滑杆即重绘、比例轨分界线跟手（无缓动）；结果板首次出现 120ms 淡入上移 6px；工作态按钮内换 progress"
+      },
+      {
+        "type": "prose",
+        "variant": "完整渲染冻结 opening 短答段落与其两条链接（Open the face mashup tool / See Pr",
+        "label": "短答段"
+      },
+      {
+        "type": "cards",
+        "variant": "完整渲染该节 h2、导语与四条题文行：无框题文行（Space Grotesk 700 20px 标题在上、Work Sa",
+        "source": "tool"
+      },
+      {
+        "type": "steps",
+        "variant": "完整渲染该节 h2、导语、四拍有序步骤与随后的 'What each stage reads and returns'",
+        "source": "how-it-works"
+      },
+      {
+        "type": "timeline",
+        "variant": "完整渲染该节 h2、导语、四拍'每 10% 走一格'的建议、'Pick the stop that reads as o",
+        "source": "examples"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "完整渲染该节 h2、导语、四条手对齐步骤与七条'为什么自动对齐会失败'的题文行（两列、窄屏单列）：数字与正文同字号深墨；",
+                "source": "alignment-help"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 4,
+            "children": [
+              {
+                "type": "media",
+                "variant": "栏宽原创几何图版 /images/landmark-seam.png：浅黄绿底、2px #14170C 边、12px 圆"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "variant": "完整渲染该节 h2、导语与五条题文行（按冻结原文）：整组落在浅黄绿 #F1F9CE 平涂色阶块（14px 圆角）上，无描",
+        "source": "privacy"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "完整渲染该节 h2、导语与六条'同义说法'题文行（face merger / combiner / mixer / mo",
+                "source": "synonyms"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "faq",
+                "variant": "渲染冻结 data-copy='faq' 的五组问答（各自带 data-copy 的问答项）为单列原生 details/",
+                "label": "问题与回答"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "全页唯一一条深墨 #0F2B21 平涂收尾带（16px 圆角），左端一个 4px 黄绿接缝端点；内放一句回到工具的话与唯",
+        "label": "收尾带"
+      },
+      {
+        "type": "footer",
+        "variant": "深墨 #0F2B21 底：左列方标、'Face Mashup' 字标与 footer_note（#E9F5BE 字）；右",
+        "label": "页脚"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Face Mashup Pricing'（Space Grotesk 700，贴内容左缘）；上",
+          "label": "价格页题名"
+        },
+        {
+          "type": "prose",
+          "variant": "完整渲染 opening 段落与其 CTA 链接（Start a free merge），行宽 ≤78ch，左对齐；链接",
+          "label": "开场短答"
+        },
+        {
+          "type": "cards",
+          "variant": "完整渲染 plans 一节：顶部一个月付/年付切换（默认月付，年付显示每月折价与省幅）；四张方案卡并排——Free（$0",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "variant": "完整渲染 comparison 一节的分组对照表：表头下 2px #14170C 实线、偶行 #F1F9CE、推荐列（P",
+          "source": "comparison"
+        },
+        {
+          "type": "faq",
+          "variant": "完整渲染 faq 一节：h2 'Before the first charge' 与其 Stripe 说明段（保留 /r",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Contact Face Mashup'，贴内容左缘。",
+          "label": "联系页题名"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "完整渲染该节 h2、导语与条目：无框题文行单列，共享左缘。",
+                  "source": "what-to-write-about"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "完整渲染该节 h2、导语与条目：无框题文行，桌面两列、窄屏单列。",
+          "source": "what-to-include"
+        },
+        {
+          "type": "cards",
+          "variant": "完整渲染该节 h2、导语与条目，整组落在浅黄绿 #F1F9CE 平涂色阶块上（14px 圆角），无框无描边。",
+          "source": "what-we-cannot-help-with"
+        },
+        {
+          "type": "actions",
+          "variant": "深墨收尾带，唯一一条黄绿下划线链接 'Blend two faces'，href=/#tool。",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Face Mashup Terms of Use'，贴内容左缘。",
+          "label": "条款页题名"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "渲染 opening 段落，行宽 ≤78ch，左对齐。",
+              "label": "开场"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文、列表，保留原文链接；无框无底色。",
+              "source": "what-face-mashup-is"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文、列表，保留原文链接。",
+              "source": "your-photos"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文、列表，保留原文链接（/refund/、/pricing/）。",
+              "source": "accounts-and-payment"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文、列表。",
+              "source": "limits-of-the-service"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "深墨收尾带，唯一一条黄绿下划线链接 'Blend two faces'，href=/#tool。",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Face Mashup Privacy Policy'，贴内容左缘。",
+          "label": "隐私页题名"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "渲染 opening 段落，行宽 ≤78ch，左对齐。",
+              "label": "开场"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文，保留原文链接；可配一处代码绘制的 4px 深墨竖缝作为分段记号，不画图标。",
+              "source": "photos-stay-in-your-browser"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文与列表。",
+              "source": "what-we-do-keep"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文与列表，保留原文链接（/cookies/、/terms/）。",
+              "source": "who-else-sees-it"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "深墨收尾带，唯一一条黄绿下划线链接 'Blend two faces'，href=/#tool。",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Face Mashup Cookie Notice'，贴内容左缘。",
+          "label": "Cookie 页题名"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "渲染 opening 段落，行宽 ≤78ch。",
+              "label": "开场"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与正文；若该节含表格式清单，按 table 默认（2px 墨线表头、偶行 #F1F9CE、窄屏行卡）",
+              "source": "what-is-set"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与正文与列表。",
+              "source": "what-is-not-set"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与正文与列表，保留原文链接。",
+              "source": "how-to-clear-them"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "深墨收尾带，唯一一条黄绿下划线链接 'Blend two faces'，href=/#tool。",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只渲染冻结 H1 一行 'Face Mashup Refund and Cancellation'，贴内容左缘。",
+          "label": "退款页题名"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "渲染 opening 段落，行宽 ≤78ch。",
+              "label": "开场"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文与列表，保留原文链接。",
+              "source": "cancelling-a-plan"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文与列表。",
+              "source": "refunding-a-pack"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染该节 h2 与全部正文与列表，保留指向 /contact/ 的原文链接。",
+              "source": "when-a-result-is-wrong"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "深墨收尾带，唯一一条黄绿下划线链接 'Blend two faces'，href=/#tool。",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "capability": "face-mashup-blend"
+        },
+        {
+          "type": "prose",
+          "label": "短答段"
+        },
+        {
+          "type": "cards",
+          "source": "tool"
+        },
+        {
+          "type": "steps",
+          "source": "how-it-works"
+        },
+        {
+          "type": "timeline",
+          "source": "examples"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "alignment-help"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "children": [
+                {
+                  "type": "media"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "source": "privacy"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "synonyms"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "faq",
+                  "label": "问题与回答"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "label": "收尾带"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "face-mashup-blend",
+    "title": "Face Mashup — align and blend two front-facing photos into one centered image",
+    "jtbd": "Load two front-facing photos or the built-in sample pair, auto-align eyes, nose and mouth (manual landmark dragging when detection fails), blend the faces with a live 0-100% slider, and download the centered merged image.",
+    "inputs": [
+      {
+        "id": "photo-a",
+        "kind": "file",
+        "label": "Photo A",
+        "help": "The left half of the blend. Give both photos, or press Try the sample pair once.",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "Both eyes and the mouth visible, the face at least a tenth of the frame, under 20 MB; a phone selfie at arm's length in daylight works.",
+          "content": "a front-facing portrait"
+        }
+      },
+      {
+        "id": "photo-b",
+        "kind": "file",
+        "label": "Photo B",
+        "help": "The right half of the blend; 100% shows this photo alone.",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "Same rules as Photo A: both eyes and the mouth visible, face at least a tenth of the frame, upright, under 20 MB.",
+          "content": "a second front-facing photo"
+        }
+      },
+      {
+        "id": "ratio",
+        "kind": "number",
+        "label": "Blend ratio (% toward Photo B)",
+        "help": "0% shows Photo A alone, 100% shows Photo B alone, 50% is a true half-and-half. The live slider [data-ratio] writes this value and its output shows it."
+      }
+    ],
+    "output": {
+      "label": "Centered blended face (1024x1024 PNG) and the live readout line",
+      "description": "With both photos present the tool blends them on a canvas in the visitor's browser and draws the centered result on the plate ([data-result] canvas, with a 4 px seam at the current ratio). The status"
+    },
+    "acceptance": [
+      {
+        "id": "sample-pair-50",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "50% blend"
+          },
+          {
+            "kind": "contains",
+            "value": "1024x1024"
+          },
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try the sample pair"
+          }
+        ]
+      },
+      {
+        "id": "own-two-photos-30",
+        "given": {
+          "ratio": "30"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "30% blend"
+          },
+          {
+            "kind": "contains",
+            "value": "1024x1024"
+          },
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "photo_a",
+            "fixture": "image-png"
+          },
+          {
+            "do": "upload",
+            "target": "photo_b",
+            "fixture": "image-png"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          }
+        ]
+      },
+      {
+        "id": "ratio-zero",
+        "given": {
+          "ratio": "0"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "0% blend"
+          },
+          {
+            "kind": "contains",
+            "value": "1024x1024"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try the sample pair"
+          }
+        ]
+      },
+      {
+        "id": "manual-landmarks",
+        "given": {
+          "ratio": "50"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Drag the eye, nose and mouth points"
+          },
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "photo_a",
+            "fixture": "image-png"
+          },
+          {
+            "do": "upload",
+            "target": "photo_b",
+            "fixture": "image-png"
+          },
+          {
+            "do": "click",
+            "target": "Align by hand"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Both photos are decoded from the visitor's own file input and blended on a canvas in this tab; nothing is uploaded, nothing is stored, and closing the tab clears everything. Face detection uses the br"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Load two front-facing photos or the built-in sample pair, auto-align eyes, nose and mouth (manual landmark dragging when detection fails), blend the faces with a live 0-100% slider, and download the centered merged image."],"requiresAuth":true,"requiresBilling":true},
+  "publicSalesAllowed": true,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "2a8cfe6fc526b9db747d2b162ea18aeb2dd4cad7073f4a89d1bc5c31fc2710c1",
+  "assetPlan": [
+  {
+    "path": "/images/entities/stage-landmark.svg",
+    "subject": "Landmark search",
+    "purpose": "",
+    "alt": "Landmark search",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "stage-landmark",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/stage-align.svg",
+    "subject": "Alignment",
+    "purpose": "",
+    "alt": "Alignment",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "stage-align",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/stage-blend.svg",
+    "subject": "Blend",
+    "purpose": "",
+    "alt": "Blend",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "stage-blend",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ratio-0.svg",
+    "subject": "0%",
+    "purpose": "",
+    "alt": "0%",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ratio-0",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ratio-25.svg",
+    "subject": "25%",
+    "purpose": "",
+    "alt": "25%",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ratio-25",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ratio-50.svg",
+    "subject": "50%",
+    "purpose": "",
+    "alt": "50%",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ratio-50",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ratio-75.svg",
+    "subject": "75%",
+    "purpose": "",
+    "alt": "75%",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ratio-75",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ratio-100.svg",
+    "subject": "100%",
+    "purpose": "",
+    "alt": "100%",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ratio-100",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/free.svg",
+    "subject": "Free",
+    "purpose": "",
+    "alt": "Free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pro.svg",
+    "subject": "Pro",
+    "purpose": "",
+    "alt": "Pro",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Pro",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/studio.svg",
+    "subject": "Studio",
+    "purpose": "",
+    "alt": "Studio",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Studio",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/10-hd-exports.svg",
+    "subject": "10 HD Exports",
+    "purpose": "",
+    "alt": "10 HD Exports",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "10 HD Exports",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{\n  --background:#D5EE63;\n  --surface:#FFFFFF;\n  --surface-alt:#F1F9CE;\n  --text:#14170C;\n  --muted:#3B4322;\n  --accent:#14352A;\n  --on-accent:#FFFFFF;\n  --secondary:#0F2B21;\n  --line:#14170C;\n  --radius:14px;\n  --fm-band:#C2E24B;\n  --fm-pale:#EAF6B4;\n  --fm-mid:#55703A;\n  --fm-ink-on-deep:#F2F9D8;\n}\nhtml{background:var(--background);}\nbody{background:var(--background);color:var(--text);font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.62;-webkit-font-smoothing:antialiased;}\n:where(h1,h2,h3,h4){font-family:'Space Grotesk','Work Sans',system-ui,sans-serif;font-weight:700;letter-spacing:-0.015em;text-wrap:balance;color:var(--text);}\np,li,dd{text-wrap:pretty;}\n:where(p,li){max-width:78ch;}\na{color:var(--accent);text-underline-offset:2px;text-decoration-thickness:1px;}\na:hover{text-decoration-thickness:3px;}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}\nnumeric,td,.fm-num{font-variant-numeric:tabular-nums;}\n.fm-sheet{background:var(--surface);}\n.fm-step{background:var(--surface-alt);}\n.ss-primary{min-height:52px;padding:0 24px;background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:0;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,transform 120ms ease;}\n.ss-primary:hover{background:#0B241C;border-color:#0B241C;}\n.ss-primary:active{background:#08190F;border-color:#08190F;transform:translateY(1px);}\n.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px;}\n.ss-primary[aria-disabled='true'],.ss-primary:disabled{background:var(--fm-mid);border-color:var(--fm-mid);color:var(--fm-ink-on-deep);cursor:not-allowed;transform:none;}\n.ss-secondary{min-height:46px;padding:0 20px;background:var(--surface);color:var(--text);border:2px solid var(--text);border-radius:10px;font-family:'Space Grotesk',sans-serif;font-weight:600;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease;}\n.ss-secondary:hover{background:var(--fm-pale);border-color:var(--accent);}\n.ss-secondary:active{background:var(--fm-band);border-color:var(--accent);}\n.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n.ss-drop{background:var(--surface-alt);border:2px dashed #4E5A2A;border-radius:12px;transition:background-color 120ms ease,border-color 120ms ease;}\n.ss-drop:hover{background:var(--fm-pale);border-color:var(--text);}\n.ss-drop.is-dragover,.ss-drop[data-dragging='true']{background:var(--fm-band);border-style:solid;border-color:var(--accent);}\n.ss-drop.is-filled{background:var(--surface);border-style:solid;border-color:var(--accent);}\n.ss-field-control input,.ss-field-control select,.ss-field-control textarea{background:var(--surface);color:var(--text);border:2px solid #4E5A2A;border-radius:10px;}\n.ss-field-control input:hover,.ss-field-control select:hover,.ss-field-control textarea:hover{border-color:var(--text);}\n.ss-field-control input:focus-visible,.ss-field-control select:focus-visible,.ss-field-control textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--accent);}\n.ss-field-control select{appearance:none;-webkit-appearance:none;}\n.ss-field-control [aria-invalid='true']{border-color:#8A1F12;}\n.fm-ratio{-webkit-appearance:none;appearance:none;width:100%;min-height:44px;background:transparent;cursor:pointer;}\n.fm-ratio::-webkit-slider-runnable-track{height:14px;border-radius:999px;background:var(--fm-pale);border:2px solid var(--text);}\n.fm-ratio::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:32px;height:32px;margin-top:-11px;border-radius:50%;background:var(--accent);border:3px solid #FFFFFF;}\n.fm-ratio:hover::-webkit-slider-thumb{background:#0B241C;}\n.fm-ratio:active::-webkit-slider-thumb{background:#08190F;}\n.fm-ratio::-moz-range-track{height:14px;border-radius:999px;background:var(--fm-pale);border:2px solid var(--text);}\n.fm-ratio::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--accent);border:3px solid #FFFFFF;}\n.fm-ratio:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:12px;}\n.fm-rail{display:flex;height:16px;border:2px solid var(--text);border-radius:8px;overflow:hidden;background:var(--surface);}\n.fm-rail-a{width:var(--pct,50%);background:var(--accent);}\n.fm-rail-seam{width:4px;flex:none;background:var(--text);}\n.fm-rail-b{flex:1;background:var(--fm-band);}\n.fm-plate{background:var(--surface);border:2px solid var(--text);border-radius:12px;}\n.fm-canvas{display:block;width:100%;height:auto;max-width:340px;margin-inline:auto;aspect-ratio:1/1;border-radius:8px;background:var(--fm-pale);}\n.fm-readout{font-family:'Space Grotesk',sans-serif;font-weight:700;}\n.fm-status{background:var(--fm-pale);color:var(--muted);font-size:0.9375rem;line-height:1.5;}\n.fm-status[data-tone='error']{color:#8A1F12;}\n.fm-deep{background:var(--secondary);color:var(--fm-ink-on-deep);border-radius:16px;}\n.fm-deep a{color:var(--background);}\n.fm-deep :focus-visible{outline-color:var(--background);}\n.fm-footer{background:var(--secondary);color:#E9F5BE;}\n.fm-footer a{color:var(--background);}\n.fm-footer :focus-visible{outline-color:var(--background);}\n.fm-figure svg,.fm-figure img{display:block;width:100%;height:auto;border-radius:12px;border:2px solid var(--text);}\n.fm-caption{color:var(--muted);font-size:0.875rem;line-height:1.5;}\n.fm-progress{background:var(--fm-pale);border-radius:999px;overflow:hidden;}\n.fm-progress>span{display:block;height:100%;background:var(--accent);transition:width 160ms ease-out;}\n@keyframes fm-plate-in{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}\n.fm-plate[data-appear='true']{animation:fm-plate-in 120ms cubic-bezier(0.2,0,0,1) both;}\n@media (prefers-reduced-motion:reduce){.fm-plate[data-appear='true']{animation:none;}*{transition-duration:1ms!important;animation-duration:1ms!important;}}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "face-mashup-blend"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "Blend faces",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refund and cancellation",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Cookie Notice",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Face Mashup is an independent site run by one person; a blend is an average of the two photos you load, never a prediction or a face swap. Photos are processed in your browser and never uploaded, and paid plans and HD export packs are billed in USD through Stripe."
+}

@@ -1,0 +1,17 @@
+{
+  "available": [
+    "/images/entities/stage-landmark.svg",
+    "/images/entities/stage-align.svg",
+    "/images/entities/stage-blend.svg",
+    "/images/entities/ratio-0.svg",
+    "/images/entities/ratio-25.svg",
+    "/images/entities/ratio-50.svg",
+    "/images/entities/ratio-75.svg",
+    "/images/entities/ratio-100.svg",
+    "/images/entities/free.svg",
+    "/images/entities/pro.svg",
+    "/images/entities/studio.svg",
+    "/images/entities/10-hd-exports.svg"
+  ],
+  "missing": []
+}

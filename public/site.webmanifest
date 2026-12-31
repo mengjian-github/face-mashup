@@ -1,0 +1,16 @@
+{
+  "name": "Face Mashup",
+  "short_name": "Face Mashup",
+  "description": "Mash up two photos into one face with a 0-100% blend slider. Auto face alignment, manual fix if it fails, free PNG download. Photos stay in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#d5ee63",
+  "theme_color": "#d5ee63",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
