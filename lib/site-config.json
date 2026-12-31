@@ -1256,6 +1256,8 @@
     }
   ],
   "footerNote": "Face Mashup is an independent site run by one person; a blend is an average of the two photos you load, never a prediction or a face swap. Photos are processed in your browser and never uploaded, and paid plans and HD export packs are billed in USD through Stripe.",
+  "contactEmail": "hello@facemashup.org",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-WVQGH6DHT2",
     "clarity": "101fdhpan4z",
