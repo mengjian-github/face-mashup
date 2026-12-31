@@ -1,0 +1,195 @@
+{
+  "title": "How to Merge Two Faces in Photoshop — a 50% Browser Blend",
+  "description": "Merge two faces in Photoshop by hand: align layers, set opacity, blend mode and a mask. Then do a 50% browser blend from the sample pair, no upload needed.",
+  "h1": "How to Merge Two Faces in Photoshop, Step by Step",
+  "heroText": "How to merge two faces in Photoshop, in one sentence: stack both photos as layers in one document, align the eyes and mouth by hand, and blend them with layer opacity, a blend mode and a layer mask. That is the whole method. The step that decides whether the result reads as one face or as two faces seen through each other is the seam, and the seam is where most attempts go wrong. Below is the manual route in order, then a browser shortcut for the mix-and-preview part, then an honest note on what neither one fixes.",
+  "ctas": [
+    {
+      "label": "Try the 50% blend",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "align-the-layers",
+      "title": "The Photoshop method: align the layers by hand",
+      "body": "Everything below assumes one document holding two layers, with the original files kept safe outside it. Open the photo that should stay sharpest as the base, then place the second photo above it on its own layer so the two never overwrite each other. Adobe's documentation covers layer order, visibility and opacity in its [layer basics guide](https://helpx.adobe.com/photoshop/using/layer-basics.html), and transformation handles in its [Free Transform guide](https://helpx.adobe.com/photoshop/using/free-transforming-layers.html). Lower the top layer's opacity before you align anything: at full opacity you are moving a face you cannot see through. The alignment stage is the first place to get right when you are learning how to merge two faces in Photoshop. Work at a comfortable zoom and move between the two faces often; alignment is easier when you compare like features rather than staring at the whole image.",
+      "items": [
+        {
+          "title": "Put both photos in one document",
+          "body": "Open the base photo, then use File > Place Embedded for the second, or copy it and paste. Each face now has its own layer; keep the originals saved separately so a bad transform costs nothing."
+        },
+        {
+          "title": "Drop the top layer to about 50% so both faces show",
+          "body": "This is a working opacity for alignment, not a final blend ratio. The point is to see the second face through the first while you move it."
+        },
+        {
+          "title": "Line up the eyes first",
+          "body": "With the Move tool, drag the top face until the pupils of both faces sit on the same horizontal line and the eye spacing looks equal. Zoom in before judging. The eye line is the reference everything else is judged against, so resist adjusting it later."
+        },
+        {
+          "title": "Match face size and head tilt",
+          "body": "Free Transform (Ctrl+T on Windows, Cmd+T on Mac) gives handles around the layer: drag a corner to scale, hover just outside a corner to rotate. Scale the top face until the eye distance matches the base, then rotate until the head tilt agrees."
+        },
+        {
+          "title": "Check the alignment by toggling the layer",
+          "body": "Click the top layer's eye icon on and off. If the mouth, nose or hairline jumps sideways between the two states, the layers are not aligned yet — fix it now rather than trying to hide it with a mask."
+        }
+      ]
+    },
+    {
+      "id": "opacity-blend-mode-mask",
+      "title": "Step by step: opacity, blend mode and a mask",
+      "body": "With the landmarks stacked, the mix itself is a set of controls and a brush. This is how to merge two faces in Photoshop once the layers are in position: decide the split, choose the maths, then paint the seam. The controls interact, so change one at a time and watch the same feature — usually the eyes — as you do. If the eyes are wrong, no blend mode saves the face.",
+      "items": [
+        {
+          "title": "1. Set the top layer to 50% for an even mix",
+          "body": "At 50% the result is the straight average of the two layers: each source contributes half. At 100% you see only the top photo, and at 0% only the base, so opacity is a weighting control between the two. Nudge it in small steps until the mix leans the way you want."
+        },
+        {
+          "title": "2. Pick a blend mode",
+          "body": "Normal is the straight average and the right default. Difference is the useful alternative while you work: aligned, similar faces cancel towards darkness because matching tones subtract, and a bright outline where the features should match tells you the alignment is off. Switch back to Normal once the check passes."
+        },
+        {
+          "title": "3. Add a layer mask and paint the seam",
+          "body": "Select the top layer and click Add Layer Mask. With a soft round brush at low flow, paint black on the mask where the base face should win, and white to bring the top face back. Work across the jaw, hairline and ears at high zoom. Adobe's [layer masks guide](https://helpx.adobe.com/photoshop/using/masking-layers.html) covers the mask controls."
+        },
+        {
+          "title": "4. Flatten and save the blend",
+          "body": "When the seam looks natural at fit-to-screen zoom, use Layer > Flatten Image, then export a copy. Keep the layered working file until you are sure; flattening is for delivery, not for editing."
+        },
+        {
+          "title": "5. Check the result at 0% and 100%",
+          "body": "Toggling the top layer off and on is the quickest proof that the blend did not just hide a misalignment. If the face changes shape rather than intensity between the two states, go back to the transform before you export."
+        }
+      ]
+    },
+    {
+      "id": "what-goes-wrong",
+      "title": "Where manual alignment and lighting go wrong",
+      "body": "Most write-ups on how to merge two faces in Photoshop skip these failures, which are the ones that show in the final image. Each one has a visible symptom and a fix that is cheaper than starting over. If two or more symptoms appear together, fix alignment and white balance first; masking a badly aligned pair only hides the problem.",
+      "items": [
+        {
+          "title": "Eye line off by a few pixels",
+          "body": "Symptom: a double pupil, even when the mouth looks right. Fix: zoom in close, nudge the top layer with the arrow keys in single steps, and recheck the horizontal line across both pupils."
+        },
+        {
+          "title": "Face scale slightly different",
+          "body": "Symptom: the eyes line up but the jaw and temples drift apart, or one face looks wider. Fix: match the distance between the pupils and the mouth first, then scale the layer; do not judge scale at fit-to-screen zoom."
+        },
+        {
+          "title": "Jaw and hair edge at the seam",
+          "body": "Symptom: a hard cutout line, a halo, or hair from the top photo sitting over the base cheek. Fix: paint the mask at high zoom with a soft, low-flow brush, feathering the transition across the jaw and hairline instead of tracing a sharp outline."
+        },
+        {
+          "title": "Opposite light direction",
+          "body": "Symptom: one side of the blended face is bright from both sources and the other side is muddy. Fix: choose the photo whose light matches the base for the lit side, paint the mask so that side wins, and lift the shadow side with Curves before blending."
+        },
+        {
+          "title": "Mixed white balance",
+          "body": "Symptom: a colour cast appears only where the second layer contributes, often green or orange around the cheeks. Fix: match white balance, tint and saturation on the top layer before blending, using a Curves or Colour Balance adjustment; do not fix it with opacity."
+        },
+        {
+          "title": "Mismatched expression or head turn",
+          "body": "Symptom: the mouth doubles or one ear disappears because the two photos were not taken from the same angle. Fix: pick a pair with similar head pose and expression; if that is impossible, mask out the conflicting feature rather than averaging it."
+        }
+      ]
+    },
+    {
+      "id": "browser-blend",
+      "title": "Do it in the browser instead",
+      "body": "If the manual route is more than you need right now, the browser blend does the alignment and averaging for you. Open the tool on the [home page](/) — it is the page that carries the blend — and use the built-in sample pair to see the 0–100% control before you load your own two photos. The page runs in the browser and does not upload the images. Face landmarks are found in the browser, the two faces are aligned, and the aligned faces are averaged at the slider value: 0 shows one source, 100 shows the other, and 50 is the halfway mix. This is not a replacement for the mask work above; it is a fast way to find the ratio and preview the pairing first.",
+      "items": [
+        {
+          "title": "Open the sample pair",
+          "body": "Load the built-in sample pair, not your own photos, for the first check. That gives you a known input: two licensed front-facing faces with the landmarks already found."
+        },
+        {
+          "title": "Set the slider to 50",
+          "body": "Drag the 0–100% slider to 50. At that setting the two aligned faces contribute equally, which matches the 50% opacity step in the manual method."
+        },
+        {
+          "title": "Compare 0 and 100",
+          "body": "Move to 0 to see the first source face and to 100 to see the second. The jump between 0, 50 and 100 is the verification: 50 should show features from both, centred on the same eye line, while the end stops should look like the separate inputs."
+        },
+        {
+          "title": "Worked example: sample pair at 50",
+          "body": "Input: the built-in sample pair, automatic landmarks, slider at 50. Output: one centred blended face. Check: eyes sit on one line and the mouth does not double; at 0 the first sample face returns, at 100 the second. If a landmark is off, drag it and the preview updates; the images stay on the device. Because the input is the same sample pair every time, you can repeat the 0, 50 and 100 comparison and see the same result, which is what makes it a useful check before using private photos."
+        },
+        {
+          "title": "Then try your own pair",
+          "body": "Use two front-facing photos with similar lighting. Expect the browser to align and average them; if a photo is a profile shot or a face is covered, the landmarks will struggle and you are back to the limits below."
+        }
+      ]
+    },
+    {
+      "id": "photoshop-vs-browser",
+      "title": "Photoshop layers vs the browser blend",
+      "body": "Photoshop wins on full manual control, retouching and keeping the source resolution. The browser blend wins on speed, a continuous 0–100% ratio and no app to install. The honest choice depends on the job, not on loyalty to either tool. Neither route is a face swap: both average two faces, so the output is a new face rather than one face pasted onto another.",
+      "items": [
+        {
+          "title": "Choose Photoshop when",
+          "body": "You need a mask that follows a jaw by hand, a retouched master at the source file's resolution, or a layered file you will keep editing. This is the route for a finished image, not a quick look."
+        },
+        {
+          "title": "Choose the browser blend when",
+          "body": "You want to see the pairing in the next minute, or you are on a phone and cannot open Photoshop. The slider gives every ratio between the two faces rather than a fixed preset, and the standard download is immediate."
+        },
+        {
+          "title": "What the browser cannot do",
+          "body": "It does not replace hand-painted seam work or full-resolution retouching. Use it as the preview step, then take the ratio you liked into the manual method if the final needs more control."
+        },
+        {
+          "title": "What Photoshop cannot do for you",
+          "body": "It cannot align a profile shot to a front-facing one or balance two photos taken under opposite light. Both methods hit the same wall when the source pair is wrong."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits: resolution, lighting and what neither method fixes",
+      "body": "Two front-facing photos with similar lighting work best. A profile shot, a covered face or mismatched light stays a problem in both methods, because neither one has the missing information to invent a consistent face. The standard browser export is also capped; use the Photoshop route when you must keep the source resolution.",
+      "items": [
+        {
+          "title": "Resolution",
+          "body": "The standard browser download is 1024 px. A larger HD export is a paid option, and the Photoshop route keeps your source resolution, so work from the originals if the final has to print large."
+        },
+        {
+          "title": "Lighting and pose",
+          "body": "Opposite key light, mixed white balance, a turned head or a covered face will still show. Fix the source pair or mask the conflict; no slider removes it."
+        },
+        {
+          "title": "Alignment failures",
+          "body": "The browser can fail to find landmarks on unusual angles; manual point dragging is the fallback, not a guarantee. Photoshop alignment is only as good as your eye at high zoom."
+        },
+        {
+          "title": "What neither method fixes",
+          "body": "It cannot turn two different people into a verified likeness or repair a missing jaw edge. If the source pair does not contain the information, the blend will not create it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What opacity should I blend two faces at?",
+      "answer": "Start at 50% on the top layer with Normal mode: that is the straight average, with each photo contributing half. Raise it above 50% to lean toward the top layer, or lower it to lean toward the base. For a portrait where one face has stronger features, 60% or 40% is often enough; use a mask for local differences rather than changing the global opacity. The 50% figure is a starting point for the mix, not a rule that survives every pair of photos."
+    },
+    {
+      "question": "Why does my result look ghosted?",
+      "answer": "Ghosting is double edges, not a blending bug. The common causes are an eye line or face scale that is a few pixels off, a head turned differently between the photos, or two light directions that do not match. The fix is alignment and mask work: check with Difference mode, zoom in, nudge the layer in single steps, and paint the seam. If the two smiles are different, no opacity setting will average them into one mouth."
+    },
+    {
+      "question": "Does it work on a phone?",
+      "answer": "The browser blend does. The tool is a web page, so you can load two photos, drag the slider and download the standard result on a phone without installing an app. The manual layer method above assumes desktop Photoshop; if you only have a phone, the browser blend is the practical route. Alignment on a small screen is easier with the sample pair first, then your own photos."
+    },
+    {
+      "question": "Are my photos uploaded?",
+      "answer": "No. The browser blend processes the photos in the browser on your device; the images are not sent to a server, and the built-in sample pair is already in the page. The Photoshop route also stays on your machine. If you use the browser route, there is no upload step to wait for or undo."
+    },
+    {
+      "question": "What resolution is the blend?",
+      "answer": "The standard browser download is 1024 px. That is enough for on-screen sharing and a quick print, but not for a large print. The Photoshop method keeps the source resolution, so the output size depends on the document you built. Larger HD exports are available on the paid plans; the free route is the standard 1024 px file."
+    }
+  ]
+}

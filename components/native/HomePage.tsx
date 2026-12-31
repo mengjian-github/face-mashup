@@ -47,6 +47,38 @@ export function HomePage() {
         <div className="fm-container fm-sections">
           <ContentSections sections={data.sections || []} />
           <FaqList faq={data.faq || []} />
+          <section className="fm-section" id="related" aria-label="Related pages">
+            <div className="fm-section-grid">
+              <div className="fm-section-head">
+                <h2 className="fm-section-title">Related</h2>
+              </div>
+              <div className="fm-section-main">
+                <ul className="fm-item-list">
+                  <li className="fm-item">
+                    <p className="fm-item-title">
+                      <a className="fm-inline-link" href="/how-to-merge-two-faces-in-photoshop/">
+                        How to Merge Two Faces in Photoshop, Step by Step
+                      </a>
+                    </p>
+                    <p className="fm-item-body">
+                      Prefer layers and masks by hand? The Photoshop method, where the seam goes wrong, and how it
+                      compares with the browser blend.
+                    </p>
+                  </li>
+                  <li className="fm-item">
+                    <p className="fm-item-title">
+                      <a className="fm-inline-link" href="/pricing/">
+                        Face Mashup Pricing
+                      </a>
+                    </p>
+                    <p className="fm-item-body">
+                      Free standard blends, and the HD export, batch and allowance plans when you need more.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
           <section className="fm-section fm-closing" id="blend-now">
             <div className="fm-closing-band">
               <p className="fm-closing-text">Free in your browser, no sign-up, and your photos never leave this device.</p>

@@ -207,12 +207,27 @@
       "copyContractRef": "copy:0121d85dee2ca986788ad650015da596b30d9d075abcbfb55422c79f9288db8f",
       "verdict": "not_applicable",
       "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/how-to-merge-two-faces-in-photoshop/",
+      "contentKey": "how-to-merge-two-faces-in-photoshop",
+      "role": "guide",
+      "title": "How to Merge Two Faces in Photoshop — a 50% Browser Blend",
+      "description": "Merge two faces in Photoshop by hand: align layers, set opacity, blend mode and a mask. Then do a 50% browser blend from the sample pair, no upload needed.",
+      "index": true,
+      "navLabel": "Merge Faces in Photoshop",
+      "lastModified": "2026-12-31",
+      "canonical": "/how-to-merge-two-faces-in-photoshop/"
     }
   ],
   "nav": [
     {
       "label": "Blend faces",
       "href": "/"
+    },
+    {
+      "label": "Merge Faces in Photoshop",
+      "href": "/how-to-merge-two-faces-in-photoshop/"
     },
     {
       "label": "Pricing",
@@ -1217,6 +1232,10 @@
         {
           "label": "Blend faces",
           "href": "/"
+        },
+        {
+          "label": "Merge Faces in Photoshop",
+          "href": "/how-to-merge-two-faces-in-photoshop/"
         },
         {
           "label": "Pricing",
