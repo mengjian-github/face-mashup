@@ -219,15 +219,21 @@ async function planResponse(env, request) {
     limits.batchRatios = 0;
   }
   const user = await sessionUser(env, request);
+  const paid = plan !== "free" || hdCredits > 0;
+  const plans = {};
+  for (const [id, l] of Object.entries(LIMITS)) plans[id] = { title: l.title, limits: { ...l } };
   return {
-    plan,
+    paid,
+    plan: paid ? plan : "free",
     tier: plan,
-    active: plan !== "free" || hdCredits > 0,
+    active: paid,
     signedIn: !!user,
     email: user?.email || null,
     limits,
+    used: { mergesPerMonth: 0, batchExportsPerMonth: 0 },
     entitlements: { hdExport: limits.maxExportPx > 1024 || hdCredits > 0 || plan === "pro" || plan === "studio", batchExports: limits.batchExportsPerMonth, batchRatios: limits.batchRatios, hdCredits },
     periodEnd,
+    plans,
     free: LIMITS.free,
     pro: LIMITS.pro,
   };
