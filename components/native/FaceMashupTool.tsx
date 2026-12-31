@@ -250,11 +250,9 @@ function PhotoDrop({
   const inputId = `photo_${slot}`;
   return (
     <div className="fm-drop-wrap">
-      <label className="fm-field-label" htmlFor={inputId}>
-        {label}
-      </label>
-      <div
-        className={`fm-drop${over ? " is-dragover" : ""}${photo ? " is-ready" : ""}`}
+      <label
+        className={`fm-field-label fm-drop${over ? " is-dragover" : ""}${photo ? " is-ready" : ""}`}
+        htmlFor={inputId}
         data-photo-zone={slot}
         onDragOver={(e) => {
           e.preventDefault();
@@ -268,6 +266,7 @@ function PhotoDrop({
           if (file) onFile(file);
         }}
       >
+        <span className="fm-drop-caption">{label}</span>
         <input
           id={inputId}
           name={inputId}
@@ -317,7 +316,7 @@ function PhotoDrop({
             <span className="fm-drop-hint">{strings.dropHint}</span>
           </div>
         )}
-      </div>
+      </label>
       {error ? (
         <p className="fm-field-error" role="alert">
           {error}
