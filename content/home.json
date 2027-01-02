@@ -268,6 +268,91 @@
         }
       ]
     }
+    },
+    {
+      "id": "first-mashup",
+      "title": "Make your first face mashup with the sample pair, step by step",
+      "body": "You do not need two portraits of your own to see what the engine does: the built-in sample pair runs the whole pipeline in a few seconds. This walkthrough is how to make a face mashup from nothing but what ships on the page, and every step links straight back to the [face mashup tool](/) so you can follow along in a second tab.",
+      "steps": [
+        {
+          "title": "Load the sample pair",
+          "body": "Open the [face mashup tool](/), press the sample button, and both portraits arrive pre-loaded. Nothing is uploaded — the images are read in your browser, which is why a face mashup online can start this fast."
+        },
+        {
+          "title": "Let automatic alignment place the landmarks",
+          "body": "The engine finds the eyes, nose and mouth on its own. On the sample pair this succeeds, so the next screen shows both faces straightened onto one shared landmark frame."
+        },
+        {
+          "title": "Drag the slider and watch the blend",
+          "body": "Move the ratio to 50% for a true half-and-half, then try 25% and 75% to see how the emphasis shifts. Each position updates the preview live with no re-run needed."
+        },
+        {
+          "title": "Download the result",
+          "body": "What you get is a face mashup free of watermarks — a 1024 px centered image, no account, nothing paid. Press download and the file lands in your usual downloads folder."
+        }
+      ]
+    },
+    {
+      "id": "checked-50",
+      "title": "What the checked 50% result shows and how to verify it",
+      "body": "The ratio table above marks the midpoint as checked, and that 50% stop is where a blend is judged hardest. At the midpoint both portraits are weighted equally: the eyes sit halfway between the two pairs, the nose takes a position between the originals, and the mouth follows the wider lip line. Run the [face mashup engine](/) to the 50% mark and compare against the ends before judging the middle.",
+      "items": [
+        {
+          "title": "Verify with the two ends first",
+          "body": "Set the slider to 0% and 100%. Each end shows one source face exactly as the alignment stage placed it. If both ends look correct, any problem in the middle is blending, not alignment."
+        },
+        {
+          "title": "Check the eye line and the frame",
+          "body": "In the checked 50% output, both eye pairs should sit level, centered, and at one shared scale. A tilted eye line means one landmark set drifted — fix it by hand before judging the blend itself."
+        },
+        {
+          "title": "Compare against the sources",
+          "body": "Place the blend beside each original in the [face mashup tool](/). Every feature should read as genuinely between the two; a feature stuck on one face means the ratio pulled toward the wrong side of the frame."
+        }
+      ]
+    },
+    {
+      "id": "fixes",
+      "title": "Fixes: when detection misses or the blend looks ghosted",
+      "body": "Two failures cover most bad results, and both have short fixes inside the [face mashup tool](/).",
+      "items": [
+        {
+          "title": "Detection finds nothing",
+          "body": "Sunglasses, a face turned past about 30°, or a portrait smaller than a tenth of the frame defeat automatic detection. The fix: crop tighter around the head, or switch the [face mashup tool](/) to manual mode and drag the eye points onto the pupils — the eye spacing sets the scale for everything else."
+        },
+        {
+          "title": "The blend looks ghosted or doubled",
+          "body": "A translucent double image means the two faces never landed on the same frame. Usual causes are different shooting distances or a few degrees of tilt. Correct the landmarks by hand and blend again; photographing both sources at a similar distance prevents it."
+        },
+        {
+          "title": "Skin tones clash at the midpoint",
+          "body": "Very different lighting or skin tone averages into a muddy mid blend. Push the [face mashup engine](/) to 60/40 toward the better-lit face, or even out the white balance of the two photos first."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits: resolution, lighting, occlusion and what a blend cannot do",
+      "body": "A face mashup averages the pixels you give it, so the ceiling on quality is set before you touch the slider. Knowing these limits saves wasted attempts in the [face mashup engine](/).",
+      "items": [
+        {
+          "title": "Resolution",
+          "body": "Both photos need the face at least 100 px across; below that, landmark detection fails and the free 1024 px export has nothing sharp to average. A camera original and its resized copy blend identically, so bigger is not better past the detection floor."
+        },
+        {
+          "title": "Lighting",
+          "body": "Warm indoor light against cool daylight produces a blend tinted halfway between the two. Match the white balance of the pair first — this is the one quality lever the [face mashup tool](/) does not pull for you."
+        },
+        {
+          "title": "Occlusion",
+          "body": "Hands, hair over one eye, or glasses hide landmarks, and a hidden point gets guessed, which shows up as a soft or misplaced feature in the output. Choose photos where both eyes and the mouth are fully visible."
+        },
+        {
+          "title": "What it cannot do",
+          "body": "No guessing a child's face, no hair changes, no ageing, no face swap. Inventing features is not something a face mashup can do: the output is strictly the average of two photographs at the ratio you set."
+        }
+      ]
+    }
   ],
   "faq": [
     {
