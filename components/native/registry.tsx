@@ -7,6 +7,7 @@ import type { PageContent } from "../../lib/content";
 import { HomePage } from "./HomePage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
+import { FaceMashupComparePage } from "./FaceMashupComparePage";
 import { PhotoshopGuidePage } from "./PhotoshopGuidePage";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
@@ -25,6 +26,7 @@ export type NativeRouteProps = {
 
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
+  "/face-mashup-vs-face-swap/": FaceMashupComparePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/how-to-merge-two-faces-in-photoshop/": PhotoshopGuidePage,

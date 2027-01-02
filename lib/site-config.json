@@ -218,6 +218,17 @@
       "navLabel": "Merge Faces in Photoshop",
       "lastModified": "2026-12-31",
       "canonical": "/how-to-merge-two-faces-in-photoshop/"
+    },
+    {
+      "path": "/face-mashup-vs-face-swap/",
+      "contentKey": "face-mashup-vs-face-swap",
+      "role": "guide",
+      "title": "Face Mashup vs Face Swap — What Each One Produces",
+      "description": "Face mashup vs face swap compared: what each output looks like, how much work each takes, and which one fits your photo. Includes a worked 50% blend of the sample pair you can reproduce in the browser.",
+      "index": true,
+      "navLabel": "Face Mashup vs Face Swap",
+      "lastModified": "2026-12-31",
+      "canonical": "/face-mashup-vs-face-swap/"
     }
   ],
   "nav": [
@@ -228,6 +239,10 @@
     {
       "label": "Merge Faces in Photoshop",
       "href": "/how-to-merge-two-faces-in-photoshop/"
+    },
+    {
+      "label": "Face Mashup vs Face Swap",
+      "href": "/face-mashup-vs-face-swap/"
     },
     {
       "label": "Pricing",
@@ -1236,6 +1251,10 @@
         {
           "label": "Merge Faces in Photoshop",
           "href": "/how-to-merge-two-faces-in-photoshop/"
+        },
+        {
+          "label": "Face Mashup vs Face Swap",
+          "href": "/face-mashup-vs-face-swap/"
         },
         {
           "label": "Pricing",

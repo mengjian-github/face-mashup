@@ -727,7 +727,7 @@ export function FaceMashupTool({ strings }: { strings: UiStrings }) {
           >
             {primaryLabel}
           </button>
-          <button type="button" className="fm-text-btn fm-sample-btn" onClick={() => void loadSample()}>
+          <button type="button" className="fm-text-btn fm-sample-btn" data-shipsite-sample="" onClick={() => void loadSample()}>
             {s.trySample}
           </button>
           <button

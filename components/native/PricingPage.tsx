@@ -90,7 +90,7 @@ function PlanCard({ tier, billing }: { tier: (typeof TIERS)[number]; billing: Bi
 
       {checkoutable ? (
         <a
-          className={`fm-btn ${tier.highlighted ? "fm-btn-primary" : "fm-btn-secondary"} fm-plan-cta`}
+          className="fm-btn fm-btn-primary fm-plan-cta"
           href={checkoutHref(tierId)}
           data-shipsite-checkout=""
           data-product={tierId}

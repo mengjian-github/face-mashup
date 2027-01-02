@@ -1,0 +1,114 @@
+{
+  "title": "Face Mashup vs Face Swap — What Each One Produces",
+  "description": "Face mashup vs face swap compared: what each output looks like, how much work each takes, and which one fits your photo. Includes a worked 50% blend of the sample pair you can reproduce in the browser.",
+  "h1": "Face Mashup vs Face Swap",
+  "heroText": "Both techniques combine two faces, but they answer different questions. A face mashup answers \"what would a mix of these two people look like?\" while a face swap answers \"what would this photo look like with a different person's face in it?\" This page compares the two, works through a real 50% blend, and helps you pick the right one.",
+  "ctas": [
+    {
+      "label": "Try the 50% blend",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-a-face-mashup-produces",
+      "title": "What a face mashup produces",
+      "body": "A face mashup (also called a face blend) builds a new, in-between face from two source photos. The whole frame changes: you choose a ratio, say 50%, and the output is one image where facial features from both photos are weighted together. Move the ratio to 30% and the second face contributes less; move it to 70% and it dominates.\n\nThe important property of a mashup is that the result is not either source person. A 50% blend of two friends produces a face that looks like a plausible relative of both — a synthetic person who never existed. Nothing in the picture is replaced; the entire face is recomposed at the ratio you set.\n\nIn practice a browser mashup works on the images directly: the tool samples both photos at a grid of points, aligns them (automatically, or by hand when you drag landmark handles), and mixes the pixels between the two aligned grids according to the ratio. The output keeps the square canvas the tool works in, so a mashup is a single standalone image rather than an edit inside another photograph."
+    },
+    {
+      "id": "what-a-face-swap-produces",
+      "title": "What a face swap produces",
+      "body": "A face swap keeps a destination photo untouched except for one region: the face. Someone's face in an existing photograph — a group shot, a portrait, a film still — is cut out and replaced with another person's face, matched to the head angle, the lighting and the skin tone of the scene. The rest of the photo (bodies, background, expression of the scene) stays exactly as it was.\n\nThat is the defining difference in the face mashup vs face swap comparison: a swap preserves the scene and replaces an identity inside it, while a mashup preserves nothing from either photo except the facial material and composes something new.\n\nA good automatic swap is a heavy computer-vision job. It has to segment the face, model the head pose, re-light the inserted face and blend the seams around the jaw and hairline. That is why most convincing swaps come from server-side or desktop models — and why a swap done casually often shows visible edges, mismatched lighting or a pasted-on look."
+    },
+    {
+      "id": "side-by-side",
+      "title": "Face mashup vs face swap, side by side",
+      "body": "The same two photos can go through either technique and the results could hardly be more different. This table lines the two up on the things that decide which one you need.",
+      "table": {
+        "caption": "Face mashup vs face swap at a glance",
+        "columns": ["", "Face mashup", "Face swap"],
+        "rows": [
+          {
+            "cells": [
+              "Output",
+              "One new in-between face, recomposed at your chosen ratio",
+              "Your original photo with one face replaced"
+            ]
+          },
+          {
+            "cells": [
+              "Identity of the result",
+              "A synthetic third face that resembles both sources",
+              "The scene keeps its identity; the swapped-in person's face takes over one region"
+            ]
+          },
+          {
+            "cells": [
+              "Effort",
+              "Two uploads and one slider; alignment is automatic, with hand-dragged landmarks as the fallback",
+              "Segmentation, pose matching and re-lighting; usually a dedicated app or desktop model"
+            ]
+          },
+          {
+            "cells": [
+              "Privacy",
+              "Runs locally in the browser: the photos never leave your device",
+              "Typically uploaded to a server where a model processes it"
+            ]
+          },
+          {
+            "cells": [
+              "Best when",
+              "You want to imagine a mix of two people, or a fun what-if face",
+              "You want one specific existing photo to star a different person"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: the sample pair at 50%",
+      "body": "The clearest way to see the difference is to run the mashup half of it yourself. The built-in tool on the home page ships with a sample pair of synthetic faces, so you can reproduce this exact example without uploading anything of your own.\n\n**Steps.** Open the tool, press \"Try the sample pair\", and it loads both sample faces, sets the ratio to 50 and runs the blend immediately. The result panel shows the blended face with the seam line marked at the 50% position. Drag the ratio to 30 and then 70 and you can watch the second face gain and lose weight in the output — the same swap-and-check you would do on real photos.\n\n**What you should see.** At 50% the output is a plausible face that shares the jaw line and face shape of the first sample and the eyes and mouth region of the second. It is not a collage of patches: the whole face is recomposed, which is exactly the property that separates a mashup from a swap.\n\n**Two notes on this example.** First, the sample pair is synthetic demo material, generated for this site — the result is a demo of the technique, not a real person's likeness. Second, if the automatic alignment puts the features slightly off, press \"Align by hand\" and drag the landmark handles on either photo until the two grids sit on the same features; a few pixels of drag visibly sharpens the blend. Everything, including this worked example, runs locally in your browser — the photos and the result never touch a server, which is also why there is no upload wait. The practical limit that comes with local processing is size: the standard browser export is a centered 1024 px file, and HD export at up to 4096 px is part of the paid plans rather than something the free lane scales up to on request."
+    },
+    {
+      "id": "when-a-swap-is-better",
+      "title": "When a face swap is the better choice",
+      "body": "Choose a swap when the photograph itself is the point and only the identity inside it needs to change:\n\n- **You have a specific picture to fix.** A group photo where one person blinked, a costume photo where you want your own face in, a poster mock-up: the scene matters, so you swap a face into it rather than compose a new one.\n- **Recognisability of the scene is the joke.** Swaps work because everyone knows the original image; the humour or the point comes from the substitution.\n- **The output must match a real context.** Lighting, pose and background come from the destination photo; a swap keeps all of it.\n\nWhat a swap does not give you is a new face. If what you want is \"what might a child of these two look like\" or \"a face that is a bit of both of us\", no amount of swapping answers that — the face mashup vs face swap decision is really the question \"new face, or same photo with a different face?\""
+    },
+    {
+      "id": "when-a-blend-is-better",
+      "title": "When a face mashup is the better choice",
+      "body": "Choose a mashup when the new, in-between face is the point:\n\n- **Imagining a mix of two people.** Couples, families, friends: a 50% blend answers the perennial what-if in one slider move.\n- **Character and avatar work.** A mashup gives you a face that is genuinely new, so it suits game avatars, story characters and profile experiments where you want something that does not belong to either source person.\n- **No uploads, no waiting.** Because a browser mashup processes both photos on your device, there is no server round trip — the blend of the sample pair finishes in a second, and your own photos never leave the machine.\n- **You want to steer the result.** The ratio slider gives direct control over how much of each face survives, and hand alignment lets you correct what the automatic pass gets wrong."
+    },
+    {
+      "id": "limits",
+      "title": "Limits to know before you start",
+      "body": "- **Local processing has a ceiling.** Everything here runs in your browser, so the free lane exports a centered 1024 px result. HD export at up to 4096 px exists on the paid plans; the [pricing page](/pricing/) lists what each one adds.\n- **Alignment is the quality dial.** Photos shot from very different angles blend poorly until you drag the landmark handles by hand; front-facing photos with similar lighting work best.\n- **A mashup cannot perform a swap.** It composes a new face; it does not insert anyone into an existing scene. If your job is a scene edit, this tool is the wrong half of the face mashup vs face swap pair — use a dedicated swap app for that.\n- **The sample pair is synthetic demo material.** Results from it demonstrate the technique; blend your own photos for real output.\n- **Not a substitute for image editing.** There is no background handling, no layer stack and no cropping — for anything beyond the face blend, a full editor is the right tool, and the [Photoshop guide](/how-to-merge-two-faces-in-photoshop/) covers the manual method layer by layer."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a face mashup the same as a face swap?",
+      "answer": "No. A mashup composes one new in-between face from two sources at a ratio you choose; a swap replaces a face inside an existing photograph and keeps the scene untouched. Same inputs, fundamentally different outputs."
+    },
+    {
+      "question": "Which one is more private?",
+      "answer": "A browser mashup that runs locally: the photos are processed on your device and never uploaded. Most automatic face swap tools upload the picture to a server where the model runs, so check a tool's processing location before you hand it a real photo."
+    },
+    {
+      "question": "Can I reproduce the worked example here?",
+      "answer": "Yes. Open the home-page tool and press \"Try the sample pair\" — it loads the built-in synthetic demo faces and blends them at 50%. Everything runs locally, so you can also drag the ratio to 30 or 70 to see the weighting change."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Face Mashup vs Face Swap",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Mashup"
+    }
+  }
+}
