@@ -1,0 +1,166 @@
+{
+  "title": "Face Mashup vs Face Swap — Blend Into One or Move a Face",
+  "description": "Face mashup vs face swap, honestly compared: a mashup blends two faces into one new face, a swap pastes a face onto another photo. When to use each, and where to do it.",
+  "path": "/face-mashup-vs-face-swap/",
+  "canonical": "https://facemashup.org/face-mashup-vs-face-swap/",
+  "h1": "Face Mashup vs Face Swap: What Is the Difference?",
+  "heroText": "A face mashup and a face swap both work from two photos, but they make different things. A face mashup averages two faces into one new face that looks like a relative of both people. A face swap moves one person's face onto another photo, so the body and background belong to one picture and the face belongs to another. Neither is better; the difference is what you want the output to be. The [face mashup tool](/) on the home page does the blend, and this page explains when that is the right choice instead of a swap.",
+  "ctas": [
+    {
+      "label": "Blend two faces free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Pro plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-mashup",
+      "title": "What a face mashup is",
+      "body": "A face mashup builds one new face from two source portraits. Both faces are placed on a shared map of eye, nose and mouth points, and the colour of every pixel is taken partly from each photo at the ratio you choose — 50% is a true half-and-half. The output is a mathematical average, not a picture of one real person: it usually looks like a plausible stranger or a relative of both sources. You control the weighting with the 0–100% slider, so you can lean toward one face or sit at the midpoint. The blend runs in the browser and the photos are not uploaded to a server.",
+      "items": [
+        {
+          "title": "The output is a new face",
+          "body": "Neither source photo survives intact; the result is a face that belongs to nobody in particular, which is exactly what 'which celebrity do we look like' party games and character studies want."
+        },
+        {
+          "title": "Symmetry and centring come free",
+          "body": "Because both faces are straightened onto the same landmark frame before averaging, small tilts and asymmetries in the originals are smoothed out and the blended face is centred."
+        }
+      ]
+    },
+    {
+      "id": "what-is-swap",
+      "title": "What a face swap is",
+      "body": "A face swap keeps one photo's body, pose and background and replaces only the face region with another person's face, warped and colour-matched to fit. The output is still recognisably the original photo — the subject is simply wearing a different face. Classic examples are swapping faces between two people in a group photo, or putting a friend's face onto a costume shot. A swap is judged by how invisibly the replacement sits in its new surroundings: matching lighting, angle and skin tone matter more than in a mashup, because the face has to agree with a body that is not going anywhere.",
+      "items": [
+        {
+          "title": "The output is an edited photo",
+          "body": "Unlike a mashup, one of the two source images stays mostly whole. If the face you swapped in is badly matched to the body, the seam shows immediately."
+        },
+        {
+          "title": "It needs more matching",
+          "body": "Head angle, light direction and skin tone have to agree between the two photos, or the swapped face reads as a pasted-on cutout rather than a believable edit."
+        }
+      ]
+    },
+    {
+      "id": "differences",
+      "title": "The differences at a glance",
+      "body": "The two techniques share inputs and diverge on output, difficulty and control. Here they are side by side.",
+      "table": {
+        "caption": "Face mashup vs face swap",
+        "columns": [
+          "",
+          "Face mashup",
+          "Face swap"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Output",
+              "One new, centred face built from two",
+              "One existing photo with the face replaced"
+            ]
+          },
+          {
+            "cells": [
+              "Who the result looks like",
+              "A relative or blend of both people",
+              "Person B's face on person A's body"
+            ]
+          },
+          {
+            "cells": [
+              "Control",
+              "A 0–100% ratio slider between the two faces",
+              "Face region, seam, colour and lighting matching"
+            ]
+          },
+          {
+            "cells": [
+              "Skill needed",
+              "None — automatic alignment, manual fix if it fails",
+              "Often manual masking or a dedicated swap app"
+            ]
+          },
+          {
+            "cells": [
+              "Typical use",
+              "Party games, 'who do we look like', character studies",
+              "Costume photos, group-photo jokes, edits"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "when-to-use",
+      "title": "When to use each",
+      "body": "The choice follows from what you want the downloaded file to be: a new face, or an old photo wearing a new face.",
+      "items": [
+        {
+          "title": "Choose a mashup when",
+          "body": "You want a single new face that resembles both people — a 'do we look related' check, a family-resemblance experiment, a fictional character or a guess-who game. You also want it fast, free and without an account: the [home page tool](/) does the whole blend in the browser."
+        },
+        {
+          "title": "Choose a swap when",
+          "body": "You want one specific existing photo to show a different person — a costume shot with a friend's face, or two people trading faces in the same picture. The output is an edit of that photo, not a new portrait."
+        },
+        {
+          "title": "Choose neither when",
+          "body": "You actually want a portrait-quality composite at print resolution with hand-painted seams — that is manual layer work, and the [Photoshop guide](/how-to-merge-two-faces-in-photoshop/) walks through it step by step."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Honest limits of the mashup (and of this comparison)
+",
+      "body": "A face mashup averages pixels; it does not invent features. It will not guess a child's face, change hair, or age a face, and it cannot put one person's face onto another person's body — that is a swap's job. It also will not turn two different people into a verified likeness, and bad sources stay bad: opposite light, mixed white balance, a turned head or a covered face carry straight into the blend. The standard download is 1024 px; higher-resolution exports are what the [paid plans](/pricing/) add. This site offers the mashup side of the comparison — it does not ship a face-swap tool, so the swap guidance above is general advice, not a product pitch.",
+      "items": []
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a face mashup the same as a face swap?",
+      "answer": "No. A mashup averages two faces into one new face at a ratio you set; a swap replaces the face region of one photo with another person's face while the rest of the photo stays unchanged. The mashup's output looks like a relative of both people; the swap's output looks like person B pasted into person A's photo."
+    },
+    {
+      "question": "Which one is easier to do?",
+      "answer": "A mashup, on this site: the home page tool finds the face landmarks, aligns the two faces and blends them in the browser with a slider, with manual landmark dragging when automatic alignment misses. A convincing face swap needs the face to match the body's angle, lighting and skin tone, which usually means manual masking or a dedicated app."
+    },
+    {
+      "question": "Do my photos get uploaded?",
+      "answer": "For the mashup, no. The blend runs entirely in your browser and the photos never reach a server — close the tab and they are gone. There is no face-swap tool on this site, so nothing there uploads either."
+    },
+    {
+      "question": "What does the face mashup cost?",
+      "answer": "The standard blend is free: pick two photos, blend and download a 1024 px centred result with no watermark or account. HD exports at up to 4096 px and multi-ratio batches are on the paid plans; prices and limits are on the pricing page."
+    },
+    {
+      "question": "Can I blend faces manually instead?",
+      "answer": "Yes. The Photoshop route stacks both photos as layers, aligns them by hand and blends with opacity, a blend mode and a layer mask — more control, more time. The Photoshop guide covers the whole method and where it goes wrong."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Face Mashup vs Face Swap: What Is the Difference?",
+        "description": "A face mashup averages two faces into one new face; a face swap moves a face onto another photo. When to use each, with links to the free browser blend tool.",
+        "url": "https://facemashup.org/face-mashup-vs-face-swap/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": []
+      }
+    ]
+  }
+}
