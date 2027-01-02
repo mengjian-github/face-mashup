@@ -179,6 +179,85 @@
       ]
     },
     {
+      "id": "what-it-is",
+      "title": "What a face mashup actually is",
+      "body": "A face mashup is one new face built from two source portraits: the geometry of both faces is placed on a shared map of eye, nose and mouth points, and the colour of every pixel is taken partly from each photo at the ratio you pick. Nothing is drawn, generated or guessed — the output is a mathematical average of the two photographs, which is why it looks like a real person you cannot quite place.",
+      "items": [
+        {
+          "title": "Why mid-ratios look uncanny",
+          "body": "Half-and-half blends combine two people's features at the same positions, so the eye reads them as a single stranger who is familiar in a way you cannot name. This is expected, not a defect: pushing the slider toward either end returns recognisability, and the midpoint is where likeness to each source is lowest.",
+          "items": null
+        },
+        {
+          "title": "The result is symmetrical by construction",
+          "body": "Because both faces are straightened onto the same landmark frame before averaging, small asymmetries in the originals — a slight head tilt, one eyebrow raised — are smoothed out. A crisp, evenly lit pair gives a sharper blend; a blurry or motion-smeared pair gives a soft one.",
+          "items": null
+        },
+        {
+          "title": "Lighting carries over, wattage does not",
+          "body": "If one photo is shot in warm indoor light and the other in cool daylight, the blend takes its tint from somewhere between the two. Matching the white balance of your two photos first — same room, same lamp, or a quick filter — is the single biggest quality lever the tool itself does not pull for you.",
+          "items": null
+        }
+      ],
+      "steps": null
+    },
+    {
+      "id": "ratio-examples",
+      "title": "Worked examples: picking a ratio for a real result",
+      "body": "The slider is a dial, not a toggle. These worked examples describe what a concrete pair of portraits produces at each stop, so you can aim for the outcome you want before dragging.",
+      "items": [
+        {
+          "title": "0% and 100% — the reference ends",
+          "body": "At 0% the output is face A alone, centred; at 100% it is face B alone, centred. Run both ends first: they show how the alignment stage placed each face, which tells you whether any middle blend is worth judging. If an end looks wrong, the middle will be wrong for the same reason.",
+          "items": null
+        },
+        {
+          "title": "25% — the gentle resemblance",
+          "body": "At three-quarters A, you get face A with a whisper of B: bone structure reads as A's, and the hairline and eye spacing shift slightly toward B. This is the stop to use when you want a photo that friends recognise as A but cannot say is quite A — the classic 'do we look related' check.",
+          "items": null
+        },
+        {
+          "title": "50% — the true half-and-half",
+          "body": "The midpoint weights both portraits equally: the nose sits between the two originals, the mouth takes the wider of the two shapes, and the result looks like neither person yet like a relative of both. Family pairs — siblings, parent and child — produce the most convincing 50% blends because their landmarks already sit close together.",
+          "items": null
+        },
+        {
+          "title": "75% — leaning into face B",
+          "body": "At one-quarter A, face B dominates and A shows up as structure around the eyes and jaw. Pairs with very different face widths benefit from this region: a 50% blend of a narrow face and a wide face can look pinched, while 65–80% keeps the wider face's frame intact.",
+          "items": null
+        }
+      ],
+      "steps": null
+    },
+    {
+      "id": "manual-anchors",
+      "title": "Manual landmark alignment, point by point",
+      "body": "When you adjust landmarks by hand, place the anchors in this order and check each one before moving on — the eyes fix the scale of everything else.",
+      "steps": [
+        {
+          "title": "First the eyes",
+          "body": "Put the two eye points on the pupils, not on the eyelids or eyebrows. The distance between them sets the scale the whole face is drawn to, so misplaced eye points stretch or squash the entire blend. On a slightly turned face, anchor the eye that is closer to the camera.",
+          "items": null
+        },
+        {
+          "title": "Then the nose",
+          "body": "Set the nose point at the base of the nose where it meets the upper lip, not at the tip. The tip moves with expression; the base stays put, so it is the steadier anchor and keeps the mouth from drifting upward in the blend.",
+          "items": null
+        },
+        {
+          "title": "Then the mouth",
+          "body": "Place the mouth point on the line where the lips meet, centred on the philtrum. A smile stretches this line sideways, so for a smiling photo, aim at the centre of the mouth rather than the corners.",
+          "items": null
+        },
+        {
+          "title": "When manual beats automatic",
+          "body": "Manual placement wins in three situations: the photo is a few degrees off straight-on and the auto result sits slightly to one side; the face wears glasses that confuse the eye detection; or the two photos were taken at different distances and the blended face is consistently too large or too small. For a clean, straight-on, evenly lit pair, the automatic pass is usually already correct and hand adjustment adds nothing.",
+          "items": null
+        }
+      ],
+      "steps": null
+    },
+    {
       "id": "synonyms",
       "title": "Face merger, combiner, mixer, morph",
       "body": "Visitors arrive looking for slightly different words for the same job: a face merger, a face combiner, a face mixer, a face morph, or simply a way to blend two faces. This page is the face mashup tool for all of them — one page, one blend.",
@@ -206,6 +285,18 @@
     {
       "question": "What happens if I close the tab?",
       "answer": "The blend is not saved on any server. Download the image before you close the tab; after that the photos are gone from the tool."
+    },
+    {
+      "question": "Does using the tool change my original photos?",
+      "answer": "No. Your files are opened read-only for blending: nothing is written back to them, nothing is renamed, and the download is always a new image file. The originals on your device stay exactly as they were."
+    },
+    {
+      "question": "Which image formats can I use?",
+      "answer": "Any still-image format your browser can display — JPEG, PNG and WebP all work. Very large camera originals are scaled down internally before blending, so a straight-from-the-camera photo and a resized copy give the same result at the same speed."
+    },
+    {
+      "question": "What do people use a face mashup for?",
+      "answer": "Party games and guessing challenges, checking which of two relatives a child resembles, fan art and character studies, and previews for portrait projects. Because nothing leaves your device, it is also used for pairs of photos people would not upload anywhere — family archives and old scans."
     },
     {
       "question": "Where do the paid exports go to?",
