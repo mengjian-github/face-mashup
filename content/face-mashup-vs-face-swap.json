@@ -120,8 +120,7 @@
     },
     {
       "id": "limits",
-      "title": "Honest limits of the mashup (and of this comparison)
-",
+      "title": "Honest limits of the mashup (and of this comparison)",
       "body": "A face mashup averages pixels; it does not invent features. It will not guess a child's face, change hair, or age a face, and it cannot put one person's face onto another person's body — that is a swap's job. It also will not turn two different people into a verified likeness, and bad sources stay bad: opposite light, mixed white balance, a turned head or a covered face carry straight into the blend. The standard download is 1024 px; higher-resolution exports are what the [paid plans](/pricing/) add. This site offers the mashup side of the comparison — it does not ship a face-swap tool, so the swap guidance above is general advice, not a product pitch.",
       "items": []
     }
